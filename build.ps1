@@ -64,8 +64,12 @@ function Test-Magic($Path, [byte[]]$Expected, $Label) {
     Write-Host "OK: $Label - $($bytes.Length) bytes"
 }
 
-$RSC7 = [byte[]]@(0x52, 0x53, 0x43, 0x37)  # "RSC7"
-$RPF7 = [byte[]]@(0x52, 0x50, 0x46, 0x37)  # "RPF7"
+$RSC7 = [byte[]]@(0x52, 0x53, 0x43, 0x37)  # "RSC7" (literal ASCII bytes)
+# RPF7 version is a little-endian DWORD 0x52504637 ("RPF7"), so on disk the
+# first 4 bytes read as ASCII "7FPR". (Verified: run #3 produced a valid
+# streamedpeds.rpf whose first bytes are "7FPR"; the old check wrongly
+# expected ASCII "RPF7" and failed a good file.)
+$RPF7 = [byte[]]@(0x37, 0x46, 0x50, 0x52)  # "7FPR" on disk = DWORD 0x52504637
 
 # ---------------------------------------------------------------- setup
 Write-Step "Setup"
