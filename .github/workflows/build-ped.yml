@@ -1,0 +1,46 @@
+name: Build wushi_female ped (XML -> binary -> dlc.rpf)
+
+# Converts the CodeWalker XML ped sources to binary GTA V files and packs
+# dlc.rpf on a free GitHub-hosted Windows runner — no Windows PC needed.
+# Trigger manually from the Actions tab (workflow_dispatch).
+# Result is uploaded as the `wushi_female_dlc` artifact (dlc.rpf).
+#
+# Cost: free. Public repos have unlimited Actions minutes; private repos on the
+# free plan get 2,000 Windows minutes/month. This build takes a few minutes.
+# The only download is GTAExtractor (a free .NET 8 CLI from gta5-mods.com that
+# uses the CodeWalker API — conversion is identical to CodeWalker itself).
+# No accounts, no paid services, no GTA V install needed.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Download GTAExtractor
+        shell: powershell
+        run: |
+          $url = "https://files.gta5-mods.com/uploads/gta-extractor/01b40d-GTAExtractor.rar"
+          Invoke-WebRequest -Uri $url -OutFile "$env:RUNNER_TEMP\GTAExtractor.rar"
+          $sevenZip = "C:\Program Files\7-Zip\7z.exe"
+          if (-not (Test-Path $sevenZip)) { $sevenZip = "7z" }
+          & $sevenZip x "$env:RUNNER_TEMP\GTAExtractor.rar" -o"$env:RUNNER_TEMP\GTAExtractor" -y
+          Get-ChildItem -Recurse "$env:RUNNER_TEMP\GTAExtractor" | Select-Object FullName, Length
+
+      - name: Build ped (XML -> binary -> dlc.rpf)
+        shell: powershell
+        run: .\build.ps1
+
+      - name: Upload dlc.rpf
+        uses: actions/upload-artifact@v4
+        with:
+          name: wushi_female_dlc
+          path: out/dlc.rpf
+          if-no-files-found: error
