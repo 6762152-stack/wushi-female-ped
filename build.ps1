@@ -1,7 +1,7 @@
-# wushi_female ped — cloud build script (runs on a GitHub-hosted Windows runner)
+# wushi_female ped - cloud build script (runs on a GitHub-hosted Windows runner)
 # Steps:
 #   1. Convert the 3 CodeWalker XML files to binary .ydd / .yft / .ytd with GTAExtractor
-#      (a .NET 8 CLI that uses the CodeWalker API — conversion is identical to CodeWalker).
+#      (a .NET 8 CLI that uses the CodeWalker API - conversion is identical to CodeWalker).
 #   2. Pack the 4 binaries (+ .ymt) into streamedpeds.rpf, then pack dlc.rpf.
 #   3. Round-trip verify: extract dlc.rpf again and check the 4 binaries are inside
 #      with valid RSC7 headers.
@@ -14,7 +14,7 @@
 #   - All files are created in their original location.
 # If the folder-rebuild behaviour differs, the script fails loudly with a listing
 # of what was actually produced, instead of guessing.
-# This script has NOT been run on a Windows runner yet — it is a prepared payload.
+# This script has NOT been run on a Windows runner yet - it is a prepared payload.
 
 $ErrorActionPreference = "Stop"
 Set-StrictMode -Version Latest
@@ -51,10 +51,10 @@ function Test-Magic($Path, [byte[]]$Expected, $Label) {
     for ($i = 0; $i -lt 4; $i++) {
         if ($bytes[$i] -ne $Expected[$i]) {
             $got = [System.Text.Encoding]::ASCII.GetString($bytes, 0, 4)
-            throw "BAD MAGIC: $Label ($Path) — expected $([System.Text.Encoding]::ASCII.GetString($Expected)), got '$got'"
+            throw "BAD MAGIC: $Label ($Path) - expected $([System.Text.Encoding]::ASCII.GetString($Expected)), got '$got'"
         }
     }
-    Write-Host "OK: $Label — $($bytes.Length) bytes"
+    Write-Host "OK: $Label - $($bytes.Length) bytes"
 }
 
 $RSC7 = [byte[]]@(0x52, 0x53, 0x43, 0x37)  # "RSC7"
