@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TextureDictionary>
+  <Item>
+    <Name>head_diff_000_a_uni</Name>
+    <Unk32 value="0" />
+    <Usage>UNKNOWN</Usage>
+    <ExtraFlags value="0" />
+    <Width value="1024" />
+    <Height value="1024" />
+    <MipLevels value="0" />
+    <Format>D3DFMT_DXT1</Format>
+    <FileName>head_diff_000_a_uni.dds</FileName>
+  </Item>
+  <Item>
+    <Name>head_normal_000</Name>
+    <Unk32 value="0" />
+    <Usage>UNKNOWN</Usage>
+    <ExtraFlags value="0" />
+    <Width value="8" />
+    <Height value="8" />
+    <MipLevels value="0" />
+    <Format>D3DFMT_DXT1</Format>
+    <FileName>head_normal_000.dds</FileName>
+  </Item>
+  <Item>
+    <Name>head_spec_000</Name>
+    <Unk32 value="0" />
+    <Usage>UNKNOWN</Usage>
+    <ExtraFlags value="0" />
+    <Width value="8" />
+    <Height value="8" />
+    <MipLevels value="0" />
+    <Format>D3DFMT_DXT1</Format>
+    <FileName>head_spec_000.dds</FileName>
+  </Item>
+  <Item>
+    <Name>lowr_diff_000_a_uni</Name>
+    <Unk32 value="0" />
+    <Usage>UNKNOWN</Usage>
+    <ExtraFlags value="0" />
+    <Width value="1024" />
+    <Height value="1024" />
+    <MipLevels value="0" />
+    <Format>D3DFMT_DXT1</Format>
+    <FileName>lowr_diff_000_a_uni.dds</FileName>
+  </Item>
+  <Item>
+    <Name>lowr_normal_000</Name>
+    <Unk32 value="0" />
+    <Usage>UNKNOWN</Usage>
+    <ExtraFlags value="0" />
+    <Width value="8" />
+    <Height value="8" />
+    <MipLevels value="0" />
+    <Format>D3DFMT_DXT1</Format>
+    <FileName>lowr_normal_000.dds</FileName>
+  </Item>
+  <Item>
+    <Name>lowr_spec_000</Name>
+    <Unk32 value="0" />
+    <Usage>UNKNOWN</Usage>
+    <ExtraFlags value="0" />
+    <Width value="8" />
+    <Height value="8" />
+    <MipLevels value="0" />
+    <Format>D3DFMT_DXT1</Format>
+    <FileName>lowr_spec_000.dds</FileName>
+  </Item>
+  <Item>
+    <Name>uppr_diff_000_a_uni</Name>
+    <Unk32 value="0" />
+    <Usage>UNKNOWN</Usage>
+    <ExtraFlags value="0" />
+    <Width value="1024" />
+    <Height value="1024" />
+    <MipLevels value="0" />
+    <Format>D3DFMT_DXT1</Format>
+    <FileName>uppr_diff_000_a_uni.dds</FileName>
+  </Item>
+  <Item>
+    <Name>uppr_normal_000</Name>
+    <Unk32 value="0" />
+    <Usage>UNKNOWN</Usage>
+    <ExtraFlags value="0" />
+    <Width value="8" />
+    <Height value="8" />
+    <MipLevels value="0" />
+    <Format>D3DFMT_DXT1</Format>
+    <FileName>uppr_normal_000.dds</FileName>
+  </Item>
+  <Item>
+    <Name>uppr_spec_000</Name>
+    <Unk32 value="0" />
+    <Usage>UNKNOWN</Usage>
+    <ExtraFlags value="0" />
+    <Width value="8" />
+    <Height value="8" />
+    <MipLevels value="0" />
+    <Format>D3DFMT_DXT1</Format>
+    <FileName>uppr_spec_000.dds</FileName>
+  </Item>
+</TextureDictionary>

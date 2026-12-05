@@ -1,0 +1,2356 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Fragment>
+  <Name>pack:/wushi_female</Name>
+  <BoundingSphereCenter x="0.0" y="0.0" z="0.0" />
+  <BoundingSphereRadius value="17.67767" />
+  <UnknownB0 value="0" />
+  <UnknownB8 value="0" />
+  <UnknownBC value="0" />
+  <UnknownC0 value="0" />
+  <UnknownC4 value="1" />
+  <UnknownCC value="0" />
+  <GravityFactor value="1" />
+  <BuoyancyFactor value="1" />
+  <Drawable>
+    <Matrix>
+      1.0 0.0 0.0
+      0.0 1.0 0.0
+      0.0 0.0 1.0
+      0.0 0.0 0.0
+    </Matrix>
+    <Name>skel</Name>
+    <BoundingSphereCenter x="0.0" y="0.0" z="0.0" />
+    <BoundingSphereRadius value="17.67767" />
+    <BoundingBoxMin x="-12.5" y="-12.5" z="0.0" />
+    <BoundingBoxMax x="12.5" y="12.5" z="0.0" />
+    <LodDistHigh value="9998" />
+    <LodDistMed value="9998" />
+    <LodDistLow value="9998" />
+    <LodDistVlow value="9998" />
+    <FlagsHigh value="1" />
+    <FlagsMed value="0" />
+    <FlagsLow value="0" />
+    <FlagsVlow value="0" />
+    <ShaderGroup>
+      <Shaders>
+        <Item>
+          <Name>ped</Name>
+          <FileName>ped.sps</FileName>
+          <RenderBucket value="0" />
+          <Parameters>
+            <Item name="DiffuseSampler" type="Texture" />
+            <Item name="TextureSamplerDiffPal" type="Texture" />
+            <Item name="VolumeSampler" type="Texture">
+              <Name>givemechecker</Name>
+            </Item>
+            <Item name="BumpSampler" type="Texture">
+              <Name>givemechecker</Name>
+            </Item>
+            <Item name="SpecSampler" type="Texture">
+              <Name>givemechecker</Name>
+            </Item>
+            <Item name="umGlobalParams" type="Vector" x="0.0024999999441206455" y="0.0024999999441206455" z="7.0" w="7.0" />
+            <Item name="envEffFatThickness" type="Vector" x="25.0" y="25.0" z="0.0" w="0.0" />
+            <Item name="specularIntensityMult" type="Vector" x="1.0" y="0.0" z="0.0" w="0.0" />
+            <Item name="specularFalloffMult" type="Vector" x="250.0" y="0.0" z="0.0" w="0.0" />
+            <Item name="specularFresnel" type="Vector" x="0.9599999785423279" y="0.0" z="0.0" w="0.0" />
+            <Item name="bumpiness" type="Vector" x="1.0" y="0.0" z="0.0" w="0.0" />
+            <Item name="detailSettings" type="Vector" x="0.10000000149011612" y="0.75" z="40.0" w="0.0" />
+            <Item name="StubbleControl" type="Vector" x="2.0" y="0.6000000238418579" z="0.0" w="0.0" />
+          </Parameters>
+        </Item>
+      </Shaders>
+    </ShaderGroup>
+    <Skeleton>
+      <Unknown1C value="16777216" />
+      <Unknown50 value="1120165584" />
+      <Unknown54 value="2042035068" />
+      <Unknown58 value="3544830102" />
+      <Bones>
+        <Item>
+          <Name>SKEL_ROOT</Name>
+          <Tag value="0" />
+          <Index value="0" />
+          <ParentIndex value="-1" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, Unk0</Flags>
+          <Translation x="0.0" y="0.007101" z="-0.018706024" />
+          <Rotation x="0.0" y="0.0" z="1.0" w="0.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_Pelvis</Name>
+          <Tag value="11816" />
+          <Index value="1" />
+          <ParentIndex value="0" />
+          <SiblingIndex value="34" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="1.30162805e-08" y="0.0" z="-0.0039649606" />
+          <Rotation x="0.0" y="0.7071066" z="0.0" w="0.70710695" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Thigh</Name>
+          <Tag value="58271" />
+          <Index value="2" />
+          <ParentIndex value="1" />
+          <SiblingIndex value="14" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.029999988" y="0.0" z="-0.100000024" />
+          <Rotation x="-0.020320822" y="0.038991686" z="-0.020011961" w="0.99883246" />
+          <Scale x="0.99999994" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Calf</Name>
+          <Tag value="63931" />
+          <Index value="3" />
+          <ParentIndex value="2" />
+          <SiblingIndex value="11" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.4501111" y="-1.7939601e-07" z="1.4887191e-06" />
+          <Rotation x="-1.2168674e-07" y="-1.2912919e-05" z="-0.020961296" w="0.9997803" />
+          <Scale x="1.0" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Foot</Name>
+          <Tag value="14201" />
+          <Index value="4" />
+          <ParentIndex value="3" />
+          <SiblingIndex value="10" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.40012497" y="-2.8451905e-07" z="-1.1813827e-05" />
+          <Rotation x="-0.021813758" y="-0.03277011" z="0.6187747" w="0.7845815" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Toe0</Name>
+          <Tag value="2108" />
+          <Index value="5" />
+          <ParentIndex value="4" />
+          <SiblingIndex value="6" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.1897367" y="7.357448e-08" z="-3.4209734e-08" />
+          <Rotation x="-0.9843181" y="-0.17640282" z="-2.1475172e-07" w="2.6566448e-07" />
+          <Scale x="0.9999997" y="0.9999998" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>IK_L_Foot</Name>
+          <Tag value="65245" />
+          <Index value="6" />
+          <ParentIndex value="4" />
+          <SiblingIndex value="7" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.11944708" y="-0.07094041" z="-3.3479864e-08" />
+          <Rotation x="-0.5803929" y="0.40391102" z="0.56413263" w="0.4263267" />
+          <Scale x="0.99999994" y="0.99999994" z="0.9999999" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>PH_L_Foot</Name>
+          <Tag value="57717" />
+          <Index value="7" />
+          <ParentIndex value="4" />
+          <SiblingIndex value="8" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.11944708" y="-0.07094041" z="-3.3479864e-08" />
+          <Rotation x="-0.5803929" y="0.40391102" z="0.56413263" w="0.4263267" />
+          <Scale x="0.99999994" y="0.99999994" z="0.9999999" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>EO_L_Foot</Name>
+          <Tag value="64157" />
+          <Index value="8" />
+          <ParentIndex value="4" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="4.656613e-09" y="2.4447218e-08" z="-1.5960268e-08" />
+          <Rotation x="0.015284155" y="-0.005164767" z="-0.32008335" w="0.947252" />
+          <Scale x="1.0" y="1.0" z="1.0000001" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>EO_L_Toe</Name>
+          <Tag value="60734" />
+          <Index value="9" />
+          <ParentIndex value="8" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.19490512" y="-5.2768655e-08" z="3.335299e-08" />
+          <Rotation x="0.8849506" y="0.46533227" z="0.016037632" w="0.008433468" />
+          <Scale x="0.9999999" y="0.9999999" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_L_CalfBack</Name>
+          <Tag value="4115" />
+          <Index value="10" />
+          <ParentIndex value="3" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.06597508" y="-0.10655027" z="-2.0116568e-06" />
+          <Rotation x="1.0774793e-06" y="3.035448e-06" z="0.020961367" w="0.9997803" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_L_Knee</Name>
+          <Tag value="46078" />
+          <Index value="11" />
+          <ParentIndex value="2" />
+          <SiblingIndex value="12" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.44289413" y="-1.8591527e-07" z="1.5402911e-06" />
+          <Rotation x="1.8626459e-07" y="8.4564186e-07" z="1.5751314e-13" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SM_L_Skirt</Name>
+          <Tag value="50201" />
+          <Index value="12" />
+          <ParentIndex value="2" />
+          <SiblingIndex value="13" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.03140839" y="0.009150172" z="-0.09421442" />
+          <Rotation x="1.4901164e-07" y="-3.0286647e-06" z="-4.5130628e-13" w="1.0" />
+          <Scale x="1.0" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_L_ThighBack</Name>
+          <Tag value="24589" />
+          <Index value="13" />
+          <ParentIndex value="2" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.3819961" y="-0.109616265" z="1.3103709e-06" />
+          <Rotation x="6.146669e-07" y="-1.0076922e-05" z="-5.960526e-07" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Thigh</Name>
+          <Tag value="51826" />
+          <Index value="14" />
+          <ParentIndex value="1" />
+          <SiblingIndex value="26" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.030000074" y="0.0" z="0.09999998" />
+          <Rotation x="0.020320712" y="-0.03898975" z="-0.020011954" w="0.9988325" />
+          <Scale x="0.99999994" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Calf</Name>
+          <Tag value="36864" />
+          <Index value="15" />
+          <ParentIndex value="14" />
+          <SiblingIndex value="23" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.45011118" y="-8.265488e-08" z="-6.2875915e-07" />
+          <Rotation x="2.7474596e-07" y="7.773077e-06" z="-0.020960407" w="0.9997803" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Foot</Name>
+          <Tag value="52301" />
+          <Index value="16" />
+          <ParentIndex value="15" />
+          <SiblingIndex value="22" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.40012485" y="-6.891787e-08" z="1.1317199e-05" />
+          <Rotation x="0.021814793" y="0.032771293" z="0.61877537" w="0.7845809" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Toe0</Name>
+          <Tag value="20781" />
+          <Index value="17" />
+          <ParentIndex value="16" />
+          <SiblingIndex value="18" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.18973663" y="-7.0314854e-08" z="3.1413947e-09" />
+          <Rotation x="-0.9843181" y="-0.17640279" z="8.70148e-08" w="1.1846261e-07" />
+          <Scale x="0.99999815" y="0.99999976" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>IK_R_Foot</Name>
+          <Tag value="35502" />
+          <Index value="18" />
+          <ParentIndex value="16" />
+          <SiblingIndex value="19" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.119446926" y="-0.0709404" z="-5.2832547e-09" />
+          <Rotation x="-0.56413186" y="0.42632756" z="0.5803924" w="0.40391183" />
+          <Scale x="1.0" y="1.0000001" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>PH_R_Foot</Name>
+          <Tag value="24806" />
+          <Index value="19" />
+          <ParentIndex value="16" />
+          <SiblingIndex value="20" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.119446926" y="-0.0709404" z="-5.2832547e-09" />
+          <Rotation x="-0.56413186" y="0.42632756" z="0.5803924" w="0.40391183" />
+          <Scale x="1.0" y="1.0000001" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>EO_R_Foot</Name>
+          <Tag value="34414" />
+          <Index value="20" />
+          <ParentIndex value="16" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="-3.1664968e-08" y="1.1641532e-08" z="-3.364221e-09" />
+          <Rotation x="-0.015330515" y="0.005207595" z="-0.32160926" w="0.9467341" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>EO_R_Toe</Name>
+          <Tag value="62948" />
+          <Index value="21" />
+          <ParentIndex value="20" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.19516838" y="-1.6681042e-08" z="-1.1641532e-10" />
+          <Rotation x="0.88465154" y="0.46517524" z="0.028040491" w="0.014744609" />
+          <Scale x="0.9999997" y="0.9999996" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_R_CalfBack</Name>
+          <Tag value="45075" />
+          <Index value="22" />
+          <ParentIndex value="15" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.062009238" y="-0.10961615" z="1.8109567e-06" />
+          <Rotation x="1.629767e-08" y="-2.1308954e-06" z="-2.2351747e-07" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_R_Knee</Name>
+          <Tag value="16335" />
+          <Index value="23" />
+          <ParentIndex value="14" />
+          <SiblingIndex value="24" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.44289413" y="-8.4517524e-08" z="-6.655464e-07" />
+          <Rotation x="3.7262534e-08" y="1.0781004e-05" z="-8.940691e-07" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SM_R_Skirt</Name>
+          <Tag value="30482" />
+          <Index value="24" />
+          <ParentIndex value="14" />
+          <SiblingIndex value="25" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.03140707" y="0.009150166" z="0.09421343" />
+          <Rotation x="2.2351742e-07" y="-5.4277543e-06" z="-1.2131976e-12" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_R_ThighBack</Name>
+          <Tag value="20899" />
+          <Index value="25" />
+          <ParentIndex value="14" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.38199612" y="-0.10961618" z="-5.955808e-07" />
+          <Rotation x="3.7252132e-08" y="-2.6002558e-06" z="-2.9802334e-07" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>RB_L_ThighRoll</Name>
+          <Tag value="23639" />
+          <Index value="26" />
+          <ParentIndex value="1" />
+          <SiblingIndex value="27" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.029999988" y="0.0" z="-0.100000024" />
+          <Rotation x="-0.0203208" y="0.03899375" z="-0.020011403" w="0.9988324" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>RB_R_ThighRoll</Name>
+          <Tag value="6442" />
+          <Index value="27" />
+          <ParentIndex value="1" />
+          <SiblingIndex value="28" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.030000074" y="0.0" z="0.09999998" />
+          <Rotation x="0.020320708" y="-0.038989786" z="-0.020011952" w="0.9988325" />
+          <Scale x="1.0" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SM_M_BackSkirtRoll</Name>
+          <Tag value="3515" />
+          <Index value="28" />
+          <ParentIndex value="1" />
+          <SiblingIndex value="31" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, Unk0</Flags>
+          <Translation x="0.0019777417" y="-0.112844825" z="2.3576785e-10" />
+          <Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SM_L_BackSkirtRoll</Name>
+          <Tag value="16562" />
+          <Index value="29" />
+          <ParentIndex value="28" />
+          <SiblingIndex value="30" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="1.6292073e-08" y="0.0" z="-0.1" />
+          <Rotation x="-0.020320756" y="0.038990997" z="-0.020011948" w="0.99883246" />
+          <Scale x="1.0" y="0.9999999" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SM_R_BackSkirtRoll</Name>
+          <Tag value="49473" />
+          <Index value="30" />
+          <ParentIndex value="28" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="-1.6292063e-08" y="0.0" z="0.1" />
+          <Rotation x="0.020321336" y="-0.03898802" z="-0.020011926" w="0.9988326" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SM_M_FrontSkirtRoll</Name>
+          <Tag value="52667" />
+          <Index value="31" />
+          <ParentIndex value="1" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, Unk0</Flags>
+          <Translation x="-0.008066893" y="0.13125922" z="-9.616454e-10" />
+          <Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SM_L_FrontSkirtRoll</Name>
+          <Tag value="39785" />
+          <Index value="32" />
+          <ParentIndex value="31" />
+          <SiblingIndex value="33" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="1.629207e-08" y="0.0" z="-0.1" />
+          <Rotation x="-0.020320756" y="0.038990997" z="-0.020011948" w="0.99883246" />
+          <Scale x="1.0" y="0.9999999" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SM_R_FrontSkirtRoll</Name>
+          <Tag value="34545" />
+          <Index value="33" />
+          <ParentIndex value="31" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="-1.6292066e-08" y="0.0" z="0.1" />
+          <Rotation x="0.020321336" y="-0.038988013" z="-0.020011926" w="0.9988326" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_Spine_Root</Name>
+          <Tag value="57597" />
+          <Index value="34" />
+          <ParentIndex value="0" />
+          <SiblingIndex value="127" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="1.30162805e-08" y="0.0" z="-0.0039649606" />
+          <Rotation x="0.0" y="-0.7071066" z="0.0" w="0.70710695" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_Spine0</Name>
+          <Tag value="23553" />
+          <Index value="35" />
+          <ParentIndex value="34" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.015139043" y="-0.0055023017" z="5.0166182e-09" />
+          <Rotation x="1.3556987e-11" y="1.1935575e-07" z="-0.04761076" w="0.99886596" />
+          <Scale x="0.99999994" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_Spine1</Name>
+          <Tag value="24816" />
+          <Index value="36" />
+          <ParentIndex value="35" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.06736702" y="3.3061955e-08" z="8.068021e-09" />
+          <Rotation x="-5.0001713e-06" y="-2.2481834e-07" z="0.04438834" w="0.9990144" />
+          <Scale x="1.0" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_Spine2</Name>
+          <Tag value="24817" />
+          <Index value="37" />
+          <ParentIndex value="36" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.06897462" y="-2.4620931e-08" z="6.565955e-09" />
+          <Rotation x="4.999035e-06" y="-1.865731e-07" z="-0.023845807" w="0.9997156" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_Spine3</Name>
+          <Tag value="24818" />
+          <Index value="38" />
+          <ParentIndex value="37" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.09009262" y="3.911555e-08" z="-2.5459607e-11" />
+          <Rotation x="-1.9875122e-06" y="-3.927125e-07" z="0.033285804" w="0.99944586" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Clavicle</Name>
+          <Tag value="64729" />
+          <Index value="39" />
+          <ParentIndex value="38" />
+          <SiblingIndex value="68" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.24079908" y="0.0039803246" z="0.11999991" />
+          <Rotation x="0.11950304" y="-0.779031" z="-0.10088331" w="0.60716754" />
+          <Scale x="0.99999994" y="1.0000004" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_UpperArm</Name>
+          <Tag value="45509" />
+          <Index value="40" />
+          <ParentIndex value="39" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.092195414" y="-8.381903e-09" z="2.2492513e-06" />
+          <Rotation x="0.06216113" y="-0.36119965" z="0.13575481" w="0.92045724" />
+          <Scale x="0.99999994" y="1.0" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Forearm</Name>
+          <Tag value="61163" />
+          <Index value="41" />
+          <ParentIndex value="40" />
+          <SiblingIndex value="66" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, Unk0</Flags>
+          <Translation x="0.32202482" y="-1.6228296e-07" z="-5.054935e-08" />
+          <Rotation x="8.8224624e-08" y="5.3155754e-06" z="0.039481632" w="0.9992203" />
+          <Scale x="0.99999994" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Hand</Name>
+          <Tag value="18905" />
+          <Index value="42" />
+          <ParentIndex value="41" />
+          <SiblingIndex value="65" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, Unk0</Flags>
+          <Translation x="0.32202485" y="-3.6507845e-07" z="-3.5972812e-06" />
+          <Rotation x="-7.522884e-12" y="-1.2621303e-05" z="-5.9604656e-07" w="1.0" />
+          <Scale x="1.0" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger00</Name>
+          <Tag value="26610" />
+          <Index value="43" />
+          <ParentIndex value="42" />
+          <SiblingIndex value="48" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.032126267" y="0.0024868976" z="0.0022962207" />
+          <Rotation x="-0.049878262" y="-0.15600894" z="0.24832503" w="0.9547293" />
+          <Scale x="1.0" y="0.99999994" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger01</Name>
+          <Tag value="4089" />
+          <Index value="44" />
+          <ParentIndex value="43" />
+          <SiblingIndex value="47" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.06997491" y="-2.0489097e-08" z="1.2917226e-07" />
+          <Rotation x="0.0052971845" y="0.011879791" z="-0.14400317" w="0.98949176" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger02</Name>
+          <Tag value="4090" />
+          <Index value="45" />
+          <ParentIndex value="44" />
+          <SiblingIndex value="46" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.044706736" y="-1.4901161e-08" z="-2.7285424e-08" />
+          <Rotation x="0.0016046792" y="0.0100029195" z="-0.11553354" w="0.993252" />
+          <Scale x="0.99999994" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_L_Finger00</Name>
+          <Tag value="35939" />
+          <Index value="46" />
+          <ParentIndex value="44" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.03106146" y="-0.0005462365" z="3.7136099e-06" />
+          <Rotation x="-1.3923254e-06" y="1.19209e-06" z="-1.6950089e-06" w="1.0" />
+          <Scale x="1.0" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_L_FingerBulge00</Name>
+          <Tag value="24504" />
+          <Index value="47" />
+          <ParentIndex value="43" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.05295016" y="-0.0026615667" z="0.01641023" />
+          <Rotation x="7.2643286e-07" y="1.4975652e-06" z="-3.725283e-07" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger10</Name>
+          <Tag value="26611" />
+          <Index value="48" />
+          <ParentIndex value="42" />
+          <SiblingIndex value="52" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.13257472" y="0.0031849463" z="-0.079321615" />
+          <Rotation x="-0.6447615" y="-0.05907288" z="-0.032986026" w="0.76138365" />
+          <Scale x="0.99999994" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger11</Name>
+          <Tag value="4169" />
+          <Index value="49" />
+          <ParentIndex value="48" />
+          <SiblingIndex value="51" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.058752257" y="-2.1024607e-07" z="-2.339948e-08" />
+          <Rotation x="-0.016798379" y="-0.031104177" z="-0.24323931" w="0.9693219" />
+          <Scale x="1.0" y="1.0000001" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger12</Name>
+          <Tag value="4170" />
+          <Index value="50" />
+          <ParentIndex value="49" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.02995196" y="8.8475645e-09" z="1.8626451e-09" />
+          <Rotation x="-0.0057920804" y="-0.010151401" z="-0.1352635" w="0.9907407" />
+          <Scale x="1.0" y="0.9999999" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_L_Finger10</Name>
+          <Tag value="35923" />
+          <Index value="51" />
+          <ParentIndex value="48" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.039499883" y="-0.0010924917" z="-1.2398232e-08" />
+          <Rotation x="1.0401736e-06" y="2.0494913e-06" z="-1.1548383e-06" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger20</Name>
+          <Tag value="26612" />
+          <Index value="52" />
+          <ParentIndex value="42" />
+          <SiblingIndex value="55" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.13211991" y="0.0005612676" z="-0.08547957" />
+          <Rotation x="-0.70209676" y="-0.100301735" z="-0.1253966" w="0.6937401" />
+          <Scale x="1.0" y="1.0000001" z="1.0000001" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger21</Name>
+          <Tag value="4185" />
+          <Index value="53" />
+          <ParentIndex value="52" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.06435291" y="-2.2076635e-07" z="1.9092113e-08" />
+          <Rotation x="-0.0070737526" y="-0.015217982" z="-0.20448434" w="0.97872597" />
+          <Scale x="1.0" y="0.9999999" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger22</Name>
+          <Tag value="4186" />
+          <Index value="54" />
+          <ParentIndex value="53" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.04079943" y="6.965199e-08" z="-1.2572855e-08" />
+          <Rotation x="-0.016172873" y="-0.028574174" z="-0.20346703" w="0.9785311" />
+          <Scale x="1.0" y="0.99999994" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger30</Name>
+          <Tag value="26613" />
+          <Index value="55" />
+          <ParentIndex value="42" />
+          <SiblingIndex value="58" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.12441768" y="-0.0019128649" z="-0.05011004" />
+          <Rotation x="-0.7838737" y="-0.029469965" z="-0.14437646" w="0.60318244" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger31</Name>
+          <Tag value="4137" />
+          <Index value="56" />
+          <ParentIndex value="55" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.05539769" y="8.288771e-08" z="2.0256266e-08" />
+          <Rotation x="0.0017438658" y="-0.0013462533" z="-0.24992198" w="0.9682635" />
+          <Scale x="0.99999994" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger32</Name>
+          <Tag value="4138" />
+          <Index value="57" />
+          <ParentIndex value="56" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.038084757" y="5.5879354e-09" z="-1.6530976e-08" />
+          <Rotation x="-0.027354375" y="-0.0050717243" z="-0.22549996" w="0.9738459" />
+          <Scale x="1.0" y="0.99999994" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger40</Name>
+          <Tag value="26614" />
+          <Index value="58" />
+          <ParentIndex value="42" />
+          <SiblingIndex value="61" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.11641877" y="-0.0037076147" z="0.006008548" />
+          <Rotation x="-0.8335519" y="0.07092613" z="-0.114803776" w="0.53570586" />
+          <Scale x="0.99999994" y="1.0000001" z="1.0000002" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger41</Name>
+          <Tag value="4153" />
+          <Index value="59" />
+          <ParentIndex value="58" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.047486056" y="-1.4901161e-08" z="7.450581e-09" />
+          <Rotation x="0.0028133423" y="-0.024782367" z="-0.34978813" w="0.9364968" />
+          <Scale x="1.0" y="1.0" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_L_Finger42</Name>
+          <Tag value="4154" />
+          <Index value="60" />
+          <ParentIndex value="59" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.02844742" y="2.7008355e-08" z="-4.0978193e-08" />
+          <Rotation x="-0.020559518" y="-0.008157891" z="-0.10414087" w="0.9943166" />
+          <Scale x="0.99999994" y="0.9999999" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>PH_L_Hand</Name>
+          <Tag value="60309" />
+          <Index value="61" />
+          <ParentIndex value="42" />
+          <SiblingIndex value="62" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.067629375" y="-2.8871e-08" z="-1.7316372e-06" />
+          <Rotation x="5.5879383e-08" y="-1.4901184e-08" z="-2.2351755e-07" w="1.0" />
+          <Scale x="1.0" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>IK_L_Hand</Name>
+          <Tag value="36029" />
+          <Index value="62" />
+          <ParentIndex value="42" />
+          <SiblingIndex value="63" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.067629375" y="-2.8871e-08" z="-1.7316372e-06" />
+          <Rotation x="5.5879383e-08" y="-1.4901184e-08" z="-2.2351755e-07" w="1.0" />
+          <Scale x="1.0" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_L_FingerTop00</Name>
+          <Tag value="41540" />
+          <Index value="63" />
+          <ParentIndex value="42" />
+          <SiblingIndex value="64" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.09917716" y="0.0045992974" z="-0.03475172" />
+          <Rotation x="-0.27495393" y="-0.16040158" z="0.105510615" w="0.942093" />
+          <Scale x="1.0" y="1.0" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_L_HandSide</Name>
+          <Tag value="51082" />
+          <Index value="64" />
+          <ParentIndex value="42" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.06342827" y="-0.0036670733" z="0.04472915" />
+          <Rotation x="-0.83355224" y="0.07092728" z="-0.1148044" w="0.53570515" />
+          <Scale x="0.9999999" y="0.99999994" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>RB_L_ForeArmRoll</Name>
+          <Tag value="61007" />
+          <Index value="65" />
+          <ParentIndex value="41" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.16101354" y="-1.6589183e-07" z="-1.2033036e-06" />
+          <Rotation x="-3.7253244e-07" y="-7.5101984e-06" z="-4.470321e-07" w="1.0" />
+          <Scale x="1.0" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>RB_L_ArmRoll</Name>
+          <Tag value="5232" />
+          <Index value="66" />
+          <ParentIndex value="40" />
+          <SiblingIndex value="67" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="6.170012e-08" y="2.0954758e-09" z="-2.200862e-08" />
+          <Rotation x="2.01703e-07" y="1.5020372e-05" z="6.075307e-08" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_L_Elbow</Name>
+          <Tag value="22711" />
+          <Index value="67" />
+          <ParentIndex value="40" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.3229975" y="-1.389999e-07" z="-1.2277598e-06" />
+          <Rotation x="4.4703506e-07" y="-5.990267e-06" z="-2.6778592e-12" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Clavicle</Name>
+          <Tag value="10706" />
+          <Index value="68" />
+          <ParentIndex value="38" />
+          <SiblingIndex value="97" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.24079892" y="0.0039803423" z="-0.12000009" />
+          <Rotation x="-0.11950152" y="0.7790325" z="-0.100879654" w="0.6071664" />
+          <Scale x="1.0" y="1.0000001" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_UpperArm</Name>
+          <Tag value="40269" />
+          <Index value="69" />
+          <ParentIndex value="68" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.09219546" y="-2.0489097e-08" z="-1.3238537e-06" />
+          <Rotation x="-0.062160186" y="0.3611933" z="0.13575435" w="0.92045987" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Forearm</Name>
+          <Tag value="28252" />
+          <Index value="70" />
+          <ParentIndex value="69" />
+          <SiblingIndex value="95" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, Unk0</Flags>
+          <Translation x="0.32202482" y="-4.656613e-10" z="-4.4673743e-06" />
+          <Rotation x="-2.2768096e-07" y="5.762263e-06" z="0.03948162" w="0.9992203" />
+          <Scale x="0.99999994" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Hand</Name>
+          <Tag value="57005" />
+          <Index value="71" />
+          <ParentIndex value="70" />
+          <SiblingIndex value="94" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, Unk0</Flags>
+          <Translation x="0.32202485" y="-2.142042e-08" z="3.0688993e-06" />
+          <Rotation x="2.980234e-07" y="-2.5779045e-06" z="-7.6827585e-13" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger00</Name>
+          <Tag value="58866" />
+          <Index value="72" />
+          <ParentIndex value="71" />
+          <SiblingIndex value="77" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.032127377" y="0.0024867943" z="-0.002300898" />
+          <Rotation x="0.049882997" y="0.15601856" z="0.24832384" w="0.9547278" />
+          <Scale x="0.99999994" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger01</Name>
+          <Tag value="64016" />
+          <Index value="73" />
+          <ParentIndex value="72" />
+          <SiblingIndex value="76" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.069974944" y="-6.193295e-08" z="3.1083843e-08" />
+          <Rotation x="-0.005295269" y="-0.011880349" z="-0.14400458" w="0.9894916" />
+          <Scale x="0.99999994" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger02</Name>
+          <Tag value="64017" />
+          <Index value="74" />
+          <ParentIndex value="73" />
+          <SiblingIndex value="75" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.04470676" y="0.0" z="-1.2438682e-07" />
+          <Rotation x="-0.0016063587" y="-0.010018816" z="-0.11553345" w="0.99325174" />
+          <Scale x="0.99999994" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_R_Finger00</Name>
+          <Tag value="11363" />
+          <Index value="75" />
+          <ParentIndex value="73" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.031060195" y="-0.00054623" z="-1.6806578e-07" />
+          <Rotation x="-2.747427e-07" y="1.7732327e-06" z="1.3783572e-06" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_R_FingerBulge00</Name>
+          <Tag value="27064" />
+          <Index value="76" />
+          <ParentIndex value="72" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.052948926" y="-0.002661502" z="-0.016402815" />
+          <Rotation x="-4.8428797e-07" y="2.607704e-07" z="1.0058283e-06" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger10</Name>
+          <Tag value="58867" />
+          <Index value="77" />
+          <ParentIndex value="71" />
+          <SiblingIndex value="81" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.13257535" y="0.0031849798" z="0.07931474" />
+          <Rotation x="-0.7613831" y="0.032992907" z="0.05908252" w="0.6447608" />
+          <Scale x="1.0" y="0.9999999" z="0.9999999" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger11</Name>
+          <Tag value="64096" />
+          <Index value="78" />
+          <ParentIndex value="77" />
+          <SiblingIndex value="80" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.05875352" y="1.5832484e-07" z="-2.2235326e-08" />
+          <Rotation x="0.016798949" y="-0.031104831" z="0.24324109" w="0.9693215" />
+          <Scale x="0.99999994" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger12</Name>
+          <Tag value="64097" />
+          <Index value="79" />
+          <ParentIndex value="78" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.02995316" y="1.1199154e-07" z="1.1175871e-08" />
+          <Rotation x="0.0057922164" y="-0.010151472" z="0.13526288" w="0.9907408" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_R_Finger10</Name>
+          <Tag value="11347" />
+          <Index value="80" />
+          <ParentIndex value="77" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.03949994" y="0.0010925229" z="-2.5029294e-08" />
+          <Rotation x="-5.8462398e-08" y="3.5413538e-07" z="2.9802305e-07" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger20</Name>
+          <Tag value="58868" />
+          <Index value="81" />
+          <ParentIndex value="71" />
+          <SiblingIndex value="84" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.13212316" y="0.00056119356" z="0.08547276" />
+          <Rotation x="-0.6937383" y="0.12540433" z="0.100311026" w="0.70209587" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger21</Name>
+          <Tag value="64112" />
+          <Index value="82" />
+          <ParentIndex value="81" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.064353004" y="1.813357e-08" z="-4.353933e-08" />
+          <Rotation x="0.007074265" y="-0.015217745" z="0.20448273" w="0.9787263" />
+          <Scale x="1.0" y="1.0" z="0.9999999" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger22</Name>
+          <Tag value="64113" />
+          <Index value="83" />
+          <ParentIndex value="82" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.04079945" y="-1.0870764e-08" z="-1.9557774e-08" />
+          <Rotation x="0.016172828" y="-0.028573882" z="0.20346753" w="0.97853106" />
+          <Scale x="0.99999994" y="1.0" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger30</Name>
+          <Tag value="58869" />
+          <Index value="84" />
+          <ParentIndex value="71" />
+          <SiblingIndex value="87" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.12442001" y="-0.0019128267" z="0.05010685" />
+          <Rotation x="-0.6031815" y="0.1443852" z="0.02947724" w="0.78387254" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger31</Name>
+          <Tag value="64064" />
+          <Index value="85" />
+          <ParentIndex value="84" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.055397745" y="2.2351742e-08" z="8.381903e-09" />
+          <Rotation x="-0.00174362" y="-0.001346932" z="0.24992262" w="0.96826327" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger32</Name>
+          <Tag value="64065" />
+          <Index value="86" />
+          <ParentIndex value="85" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.038084824" y="-9.5926225e-08" z="2.4680048e-08" />
+          <Rotation x="0.027354022" y="-0.005072775" z="0.22550021" w="0.97384584" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger40</Name>
+          <Tag value="58870" />
+          <Index value="87" />
+          <ParentIndex value="71" />
+          <SiblingIndex value="90" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.116418645" y="-0.0037075793" z="-0.0060153017" />
+          <Rotation x="-0.53570515" y="0.114814974" z="-0.07091976" w="0.8335514" />
+          <Scale x="0.99999994" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger41</Name>
+          <Tag value="64080" />
+          <Index value="88" />
+          <ParentIndex value="87" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.047486044" y="-1.1920929e-07" z="-3.5390258e-08" />
+          <Rotation x="-0.0028133197" y="-0.02478252" z="0.3497879" w="0.93649685" />
+          <Scale x="1.0" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_R_Finger42</Name>
+          <Tag value="64081" />
+          <Index value="89" />
+          <ParentIndex value="88" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.028448623" y="6.519258e-08" z="-9.685755e-08" />
+          <Rotation x="0.020559404" y="-0.008157365" z="0.10414202" w="0.99431646" />
+          <Scale x="1.0" y="0.9999998" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>PH_R_Hand</Name>
+          <Tag value="28422" />
+          <Index value="90" />
+          <ParentIndex value="71" />
+          <SiblingIndex value="91" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.06763056" y="-1.3969839e-09" z="7.997411e-08" />
+          <Rotation x="-7.450515e-08" y="4.52996e-06" z="-1.49012e-07" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>IK_R_Hand</Name>
+          <Tag value="6286" />
+          <Index value="91" />
+          <ParentIndex value="71" />
+          <SiblingIndex value="92" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.06763056" y="-1.3969839e-09" z="7.997411e-08" />
+          <Rotation x="-7.450515e-08" y="4.52996e-06" z="-1.49012e-07" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_R_FingerTop00</Name>
+          <Tag value="61259" />
+          <Index value="92" />
+          <ParentIndex value="71" />
+          <SiblingIndex value="93" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.099180385" y="0.004599333" z="0.034745626" />
+          <Rotation x="0.27495518" y="0.1604115" z="0.10550794" w="0.9420912" />
+          <Scale x="0.99999994" y="0.9999999" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_R_HandSide</Name>
+          <Tag value="26875" />
+          <Index value="93" />
+          <ParentIndex value="71" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.063427165" y="-0.0036671646" z="-0.04473091" />
+          <Rotation x="-0.5357047" y="0.11481563" z="-0.07091939" w="0.83355165" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>RB_R_ForeArmRoll</Name>
+          <Tag value="43810" />
+          <Index value="94" />
+          <ParentIndex value="70" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.16101359" y="2.3748726e-08" z="9.2853867e-07" />
+          <Rotation x="2.2351752e-07" y="-8.9407116e-08" z="-1.490117e-07" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>RB_R_ArmRoll</Name>
+          <Tag value="37119" />
+          <Index value="95" />
+          <ParentIndex value="69" />
+          <SiblingIndex value="96" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="3.259629e-08" y="-1.1641532e-09" z="-1.6634253e-08" />
+          <Rotation x="-8.7311065e-09" y="0.0" z="1.27639055e-08" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_R_Elbow</Name>
+          <Tag value="2992" />
+          <Index value="96" />
+          <ParentIndex value="69" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="0.32299733" y="3.306195e-08" z="-2.1502296e-06" />
+          <Rotation x="-1.4901053e-07" y="-3.710389e-06" z="2.9802382e-07" w="1.0" />
+          <Scale x="1.0" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_Neck_1</Name>
+          <Tag value="39317" />
+          <Index value="97" />
+          <ParentIndex value="38" />
+          <SiblingIndex value="125" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.2009974" y="1.480805e-07" z="-7.810318e-08" />
+          <Rotation x="3.0563028e-06" y="3.357438e-08" z="0.10911574" w="0.99402905" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SKEL_Head</Name>
+          <Tag value="31086" />
+          <Index value="98" />
+          <ParentIndex value="97" />
+          <SiblingIndex value="124" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="0.16031237" y="-1.4686957e-06" z="-4.5286086e-10" />
+          <Rotation x="1.20283985e-05" y="-5.104066e-07" z="-0.119667895" w="0.992814" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>IK_Head</Name>
+          <Tag value="12844" />
+          <Index value="99" />
+          <ParentIndex value="98" />
+          <SiblingIndex value="100" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="1.6938438e-08" y="1.9557664e-08" z="-7.31859e-13" />
+          <Rotation x="-5.499993e-06" y="-7.08773e-07" z="1.4086459e-06" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_Hair_Scale</Name>
+          <Tag value="50788" />
+          <Index value="100" />
+          <ParentIndex value="98" />
+          <SiblingIndex value="101" />
+          <Flags>RotX, RotY, RotZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.13193905" y="2.3468891e-07" z="1.0583831e-07" />
+          <Rotation x="-5.9999916e-06" y="-4.8965137e-07" z="1.4901457e-07" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>MH_Hair_Crown</Name>
+          <Tag value="5749" />
+          <Index value="101" />
+          <ParentIndex value="98" />
+          <SiblingIndex value="102" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.13193905" y="2.3468891e-07" z="1.0583831e-07" />
+          <Rotation x="-5.9999916e-06" y="-4.8965137e-07" z="1.4901457e-07" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FACIAL_facialRoot</Name>
+          <Tag value="65068" />
+          <Index value="102" />
+          <ParentIndex value="98" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, Unk0</Flags>
+          <Translation x="1.6938438e-08" y="1.9557664e-08" z="-7.31859e-13" />
+          <Rotation x="-5.999993e-06" y="-8.620748e-07" z="1.4086459e-06" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_L_Brow_Out_045</Name>
+          <Tag value="58331" />
+          <Index value="103" />
+          <ParentIndex value="102" />
+          <SiblingIndex value="104" />
+          <Flags>RotX, RotY, RotZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.09753473" y="-3.56141e-05" z="-0.038749404" />
+          <Rotation x="0.5993513" y="0.2143244" z="0.6475973" w="0.41888037" />
+          <Scale x="1.0000001" y="1.0000001" z="1.0000002" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_L_Lid_Upper_045</Name>
+          <Tag value="45750" />
+          <Index value="104" />
+          <ParentIndex value="102" />
+          <SiblingIndex value="105" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.082675524" y="0.009030879" z="0.1244324" />
+          <Rotation x="0.51799375" y="0.4777671" z="0.5254646" w="0.47676846" />
+          <Scale x="0.9999999" y="0.9999998" z="0.9999998" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_L_Eye_045</Name>
+          <Tag value="25260" />
+          <Index value="105" />
+          <ParentIndex value="102" />
+          <SiblingIndex value="106" />
+          <Flags>RotX, RotY, RotZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.08458672" y="0.0088344505" z="0.12386095" />
+          <Rotation x="0.5179942" y="0.47776535" z="0.52546585" w="0.47676834" />
+          <Scale x="0.99999994" y="0.99999994" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_L_CheekBone_045</Name>
+          <Tag value="21550" />
+          <Index value="106" />
+          <ParentIndex value="102" />
+          <SiblingIndex value="107" />
+          <Flags>RotX, RotY, RotZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.07094373" y="0.011318649" z="0.03382056" />
+          <Rotation x="-0.5859477" y="0.013919048" z="-0.7849499" w="0.20081156" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_L_Lip_Corner_045</Name>
+          <Tag value="29868" />
+          <Index value="107" />
+          <ParentIndex value="102" />
+          <SiblingIndex value="108" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="-0.00027079252" y="0.0032966165" z="-0.053629503" />
+          <Rotation x="0.57754177" y="0.42215455" z="0.63461107" w="0.2924037" />
+          <Scale x="1.0" y="0.9999999" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_R_Lid_Upper_045</Name>
+          <Tag value="43536" />
+          <Index value="108" />
+          <ParentIndex value="102" />
+          <SiblingIndex value="109" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.08267689" y="0.009030765" z="-0.124440044" />
+          <Rotation x="0.47561878" y="0.5267022" z="0.47888857" w="0.5167564" />
+          <Scale x="1.0" y="1.0000001" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_R_Eye_045</Name>
+          <Tag value="27474" />
+          <Index value="109" />
+          <ParentIndex value="102" />
+          <SiblingIndex value="110" />
+          <Flags>RotX, RotY, RotZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.08458665" y="0.008834352" z="-0.123864844" />
+          <Rotation x="0.47561923" y="0.52670175" z="0.4788887" w="0.51675653" />
+          <Scale x="1.0" y="1.0" z="0.9999999" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_R_CheekBone_045</Name>
+          <Tag value="19336" />
+          <Index value="110" />
+          <ParentIndex value="102" />
+          <SiblingIndex value="111" />
+          <Flags>RotX, RotY, RotZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.07094374" y="0.011318531" z="-0.033824414" />
+          <Rotation x="-0.200808" y="0.78557676" z="-0.014149613" w="0.5851027" />
+          <Scale x="0.99999994" y="0.99999976" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_R_Brow_Out_045</Name>
+          <Tag value="1356" />
+          <Index value="111" />
+          <ParentIndex value="102" />
+          <SiblingIndex value="112" />
+          <Flags>RotX, RotY, RotZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.097534835" y="-3.561381e-05" z="0.038756777" />
+          <Rotation x="0.41837552" y="0.6489626" z="0.2152589" w="0.5978906" />
+          <Scale x="1.0" y="0.9999999" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_R_Lip_Corner_045</Name>
+          <Tag value="11174" />
+          <Index value="112" />
+          <ParentIndex value="102" />
+          <SiblingIndex value="113" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="-0.00027081353" y="0.0032966044" z="0.05362949" />
+          <Rotation x="0.29177043" y="0.6354618" z="0.42257094" w="0.5766213" />
+          <Scale x="1.0" y="0.99999976" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_Brow_Centre_045</Name>
+          <Tag value="37193" />
+          <Index value="113" />
+          <ParentIndex value="102" />
+          <SiblingIndex value="114" />
+          <Flags>RotX, RotY, RotZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.09358212" y="-0.0017517017" z="7.45618e-06" />
+          <Rotation x="0.5226173" y="0.47630882" z="0.4762983" w="0.5226291" />
+          <Scale x="0.99999994" y="1.0" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_UpperLipRoot_045</Name>
+          <Tag value="20178" />
+          <Index value="114" />
+          <ParentIndex value="102" />
+          <SiblingIndex value="118" />
+          <Flags>RotX, RotY, RotZ, ScaleX, ScaleY, ScaleZ, Unk0</Flags>
+          <Translation x="0.0067017064" y="0.006016529" z="-4.3233186e-09" />
+          <Rotation x="0.4999123" y="0.5000887" z="0.5000782" w="0.49992082" />
+          <Scale x="1.0" y="0.99999994" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_UpperLip_045</Name>
+          <Tag value="61839" />
+          <Index value="115" />
+          <ParentIndex value="114" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ, Unk0</Flags>
+          <Translation x="0.07491193" y="-1.8626139e-08" z="-0.0026242433" />
+          <Rotation x="-5.0296558e-06" y="0.8380493" z="3.3355739e-06" w="0.5455945" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_L_Lip_Top_045</Name>
+          <Tag value="20279" />
+          <Index value="116" />
+          <ParentIndex value="115" />
+          <SiblingIndex value="117" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.010244504" y="0.00042582676" z="0.019771282" />
+          <Rotation x="-0.7211376" y="-0.32536674" z="0.40354717" w="0.45961592" />
+          <Scale x="1.0" y="0.9999999" z="0.9999999" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_R_Lip_Top_045</Name>
+          <Tag value="17719" />
+          <Index value="117" />
+          <ParentIndex value="115" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.010244492" y="-0.00042583054" z="0.019771297" />
+          <Rotation x="0.7212277" y="-0.3252564" z="-0.4033813" w="0.4596982" />
+          <Scale x="1.0" y="0.9999999" z="0.9999999" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_Jaw_045</Name>
+          <Tag value="46240" />
+          <Index value="118" />
+          <ParentIndex value="102" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, ScaleX, ScaleY, ScaleZ, Unk0</Flags>
+          <Translation x="0.0143843815" y="0.002774422" z="3.7499424e-06" />
+          <Rotation x="0.30999196" y="0.6355404" z="0.6355266" w="0.30999908" />
+          <Scale x="0.99999994" y="0.99999964" z="0.9999998" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_LowerLipRoot_045</Name>
+          <Tag value="17188" />
+          <Index value="119" />
+          <ParentIndex value="118" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, ScaleX, ScaleY, ScaleZ, Unk0</Flags>
+          <Translation x="0.07001077" y="-3.7252818e-08" z="-0.039241705" />
+          <Rotation x="-5.214781e-07" y="-0.32137224" z="1.5932075e-06" w="0.946953" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_LowerLip_045</Name>
+          <Tag value="20623" />
+          <Index value="120" />
+          <ParentIndex value="119" />
+          <SiblingIndex value="123" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ, Unk0</Flags>
+          <Translation x="0.059234556" y="-1.4901026e-08" z="0.00025176356" />
+          <Rotation x="1.2699378e-06" y="-0.5622359" z="1.8844802e-06" w="0.8269769" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_L_Lip_Bot_045</Name>
+          <Tag value="47419" />
+          <Index value="121" />
+          <ParentIndex value="120" />
+          <SiblingIndex value="122" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.017802555" y="0.00041619688" z="-0.010071747" />
+          <Rotation x="0.59537214" y="0.26482558" z="0.6254779" w="0.42915833" />
+          <Scale x="0.9999999" y="0.99999994" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_R_Lip_Bot_045</Name>
+          <Tag value="49979" />
+          <Index value="122" />
+          <ParentIndex value="120" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.01780244" y="-0.00041634217" z="-0.010071799" />
+          <Rotation x="-0.5946493" y="0.26532152" z="-0.62616223" w="0.4288559" />
+          <Scale x="0.9999999" y="0.9999999" z="0.99999964" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>FB_Tongue_045</Name>
+          <Tag value="47495" />
+          <Index value="123" />
+          <ParentIndex value="119" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ, ScaleX, ScaleY, ScaleZ</Flags>
+          <Translation x="0.0042177658" y="2.2737368e-13" z="0.044031497" />
+          <Rotation x="-5.2893196e-08" y="0.036999125" z="1.4286009e-06" w="0.99931526" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>RB_Neck_1</Name>
+          <Tag value="35731" />
+          <Index value="124" />
+          <ParentIndex value="97" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ</Flags>
+          <Translation x="0.0801548" y="-2.3283125e-08" z="-6.00338e-10" />
+          <Rotation x="4.5034967e-06" y="-1.1112908e-09" z="-1.2665992e-06" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SPR_L_Breast</Name>
+          <Tag value="64654" />
+          <Index value="125" />
+          <ParentIndex value="38" />
+          <SiblingIndex value="126" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="-0.00023718963" y="0.020394044" z="0.3552893" />
+          <Rotation x="0.7070293" y="-0.010466748" z="0.70702934" w="0.010466745" />
+          <Scale x="1.0" y="0.9999997" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>SPR_R_Breast</Name>
+          <Tag value="34911" />
+          <Index value="126" />
+          <ParentIndex value="38" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="-0.00023742477" y="0.020394152" z="-0.35527807" />
+          <Rotation x="0.7070293" y="-0.010466744" z="0.70702934" w="0.0104667405" />
+          <Scale x="1.0" y="0.9999997" z="0.99999994" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+        <Item>
+          <Name>IK_Root</Name>
+          <Tag value="56604" />
+          <Index value="127" />
+          <ParentIndex value="0" />
+          <SiblingIndex value="-1" />
+          <Flags>RotX, RotY, RotZ, TransX, TransY, TransZ</Flags>
+          <Translation x="1.30162805e-08" y="0.0" z="0.0" />
+          <Rotation x="0.0" y="0.0" z="0.0" w="1.0" />
+          <Scale x="1.0" y="1.0" z="1.0" />
+          <TransformUnk x="0.0" y="0.0" z="0.0" w="1.0" />
+        </Item>
+      </Bones>
+    </Skeleton>
+    <DrawableModelsHigh>
+      <Item>
+        <RenderMask value="255" />
+        <Flags value="1" />
+        <HasSkin value="1" />
+        <BoneIndex value="0" />
+        <Unknown1 value="128" />
+        <Geometries>
+          <Item>
+            <ShaderIndex value="0" />
+            <BoundingBoxMin x="-12.5" y="-12.5" z="0.0" />
+            <BoundingBoxMax x="12.5" y="12.5" z="0.0" />
+            <BoneIDs>0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127</BoneIDs>
+            <VertexBuffer>
+              <Flags value="0" />
+              <Layout type="GTAV1">
+                <Position />
+                <BlendWeights />
+                <BlendIndices />
+                <Normal />
+                <Colour0 />
+                <Colour1 />
+                <TexCoord0 />
+                <TexCoord1 />
+                <Tangent />
+              </Layout>
+              <Data>
+                -6.2500000 -12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -12.5000000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -12.5000000 -12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 -12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 -12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 -12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 -12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                12.5000000 -12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 -12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -12.5000000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -12.5000000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                12.5000000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -12.5000000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -12.5000000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                12.5000000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -12.5000000 12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -12.5000000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                12.5000000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 1.0000000   1.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 -0.0000000   0.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   0.0000000 1.0000000   0.0000000 1.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                12.5000000 -6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                12.5000000 0.0000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                12.5000000 6.2500000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                -6.2500000 12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                0.0000000 12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                6.2500000 12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+                12.5000000 12.5000000 0.0000000   0 0 255 0   0 0 0 0   0.0000000 0.0000000 1.0000000   255 128 0 255   0 0 0 0   1.0000000 -0.0000000   1.0000000 -0.0000000   1.0000000 0.0000000 0.0000000 1.0000000
+              </Data>
+            </VertexBuffer>
+            <IndexBuffer>
+              <Data>
+                0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
+                24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47
+                0 48 1 3 49 4 6 50 7 9 51 10 12 52 13 15 53 16 18 54 19 21 55 22
+                24 56 25 27 57 28 30 58 31 33 59 34 36 60 37 39 61 40 42 62 43 45 63 46
+              </Data>
+            </IndexBuffer>
+          </Item>
+        </Geometries>
+      </Item>
+    </DrawableModelsHigh>
+  </Drawable>
+  <BoneTransforms unk="1">
+    <Item>
+      -1.0 0.0 0.0 0.0
+      0.0 -1.0 0.0 0.007100999820977449
+      0.0 0.0 1.0 -0.018706023693084717
+    </Item>
+    <Item>
+      -5.399906513048336e-07 0.0 -0.9999999403953552 -1.3016280497879507e-08
+      0.0 -1.0 0.0 0.007100999820977449
+      -0.9999999403953552 0.0 5.399906513048336e-07 -0.022670984268188477
+    </Item>
+    <Item>
+      0.0770784541964531 0.042154762893915176 -0.9961334466934204 0.09999998658895493
+      0.041561875492334366 -0.9983730912208557 -0.039033591747283936 0.007100999820977449
+      -0.9961583018302917 -0.03839252144098282 -0.07870510220527649 -0.05267102271318436
+    </Item>
+    <Item>
+      0.07521814852952957 0.045348040759563446 -0.996135413646698 0.13469235599040985
+      0.08336953818798065 -0.9957537055015564 -0.03903544694185257 0.025808582082390785
+      -0.9936758279800415 -0.08011116832494736 -0.07867942005395889 -0.5010530352592468
+    </Item>
+    <Item>
+      0.037221476435661316 0.012147782370448112 -0.9992331862449646 0.16480077803134918
+      -0.9498633742332458 -0.3102033734321594 -0.03915363922715187 0.05916756018996239
+      -0.31044116616249084 0.9505925178527832 -7.512862794101238e-06 -0.8986465930938721
+    </Item>
+    <Item>
+      0.03912303224205971 0.001534704933874309 0.9992333054542542 0.17186309397220612
+      -0.9984727501869202 -0.038964252918958664 0.039153143763542175 -0.12105640023946762
+      0.03899449110031128 -0.9992392659187317 7.97989468992455e-06 -0.9575486183166504
+    </Item>
+    <Item>
+      1.0 1.5508849173784256e-06 -7.419200301228557e-06 0.16838504374027252
+      -1.4398247003555298e-06 0.9999998211860657 -5.042421094003657e-07 -0.03228489309549332
+      7.574157280032523e-06 4.1337682432640577e-07 0.9999999403953552 -1.0031633377075195
+    </Item>
+    <Item>
+      1.0 1.5508849173784256e-06 -7.419200301228557e-06 0.16838504374027252
+      -1.4398247003555298e-06 0.9999998211860657 -5.042421094003657e-07 -0.03228489309549332
+      7.574157280032523e-06 4.1337682432640577e-07 0.9999999403953552 -1.0031633377075195
+    </Item>
+    <Item>
+      0.022223971784114838 -1.9322149455547333e-05 -0.9997531175613403 0.16480079293251038
+      -0.5670232772827148 -0.8236052393913269 -0.012588722631335258 0.05916754901409149
+      -0.8234017491340637 0.5671631693840027 -0.01831476390361786 -0.8986465930938721
+    </Item>
+    <Item>
+      -0.007959099486470222 -0.011536258272826672 0.9999018311500549 0.1691323220729828
+      -0.9999678134918213 -0.00040756852831691504 -0.007964310236275196 -0.05134814232587814
+      0.0004993854672648013 -0.9999331831932068 -0.011532623320817947 -1.0591318607330322
+    </Item>
+    <Item>
+      0.07705874741077423 0.042153261601924896 -0.9961350560188293 0.13482503592967987
+      0.04156096279621124 -0.9983730912208557 -0.039032917469739914 0.13740679621696472
+      -0.9961599111557007 -0.03839249163866043 -0.07868533581495285 -0.5580748319625854
+    </Item>
+    <Item>
+      0.077080138027668 0.04215439036488533 -0.9961333274841309 0.13413603603839874
+      0.04156194254755974 -0.9983730912208557 -0.03903314843773842 0.025508636608719826
+      -0.9961581826210022 -0.038392551243305206 -0.0787067711353302 -0.4938637912273407
+    </Item>
+    <Item>
+      0.07707241922616959 0.042154461145401 -0.9961339235305786 0.1966567486524582
+      0.04156164079904556 -0.9983730316162109 -0.039033547043800354 0.002948633162304759
+      -0.99615877866745 -0.03839254006743431 -0.07869905978441238 -0.07689489424228668
+    </Item>
+    <Item>
+      0.0770583301782608 0.042153630405664444 -0.9961350560188293 0.1248214989900589
+      0.0415622778236866 -0.9983730912208557 -0.0390332005918026 0.13241535425186157
+      -0.9961598515510559 -0.03839380666613579 -0.0786849781870842 -0.42899125814437866
+    </Item>
+    <Item>
+      -0.07707566767930984 -0.04215451702475548 -0.9961336255073547 -0.10000000149011612
+      0.04156177490949631 -0.9983732104301453 0.03903345391154289 0.007100999820977449
+      -0.9961584806442261 -0.038392554968595505 0.07870230078697205 -0.052671004086732864
+    </Item>
+    <Item>
+      -0.07522568106651306 -0.04534806311130524 -0.9961347579956055 -0.13469198346138
+      0.08336807787418365 -0.9957540035247803 0.039034973829984665 0.02580847591161728
+      -0.9936752915382385 -0.08010940253734589 0.07868686318397522 -0.5010531544685364
+    </Item>
+    <Item>
+      -0.037222638726234436 -0.012143448926508427 -0.9992331266403198 -0.1648029237985611
+      -0.9498646259307861 -0.3102002441883087 0.039153389632701874 0.05916662514209747
+      -0.31043779850006104 0.9505934715270996 1.1867494322359562e-05 -0.8986464142799377
+    </Item>
+    <Item>
+      -0.039122942835092545 -0.001538459095172584 0.9992331266403198 -0.17186541855335236
+      -0.9984712600708008 -0.0389675609767437 -0.03915325179696083 -0.12105747312307358
+      0.0389978289604187 -0.999238908290863 -1.1608836757659446e-05 -0.9575479030609131
+    </Item>
+    <Item>
+      1.0 -2.109445631504059e-06 1.1716198969224934e-05 -0.16838759183883667
+      2.171378582715988e-06 1.0000001192092896 -1.1421613521633844e-07 -0.03228605538606644
+      -1.1661884855129756e-05 4.744526904687518e-08 0.9999998211860657 -1.0031627416610718
+    </Item>
+    <Item>
+      1.0 -2.109445631504059e-06 1.1716198969224934e-05 -0.16838759183883667
+      2.171378582715988e-06 1.0000001192092896 -1.1421613521633844e-07 -0.03228605538606644
+      -1.1661884855129756e-05 4.744526904687518e-08 0.9999998211860657 -1.0031627416610718
+    </Item>
+    <Item>
+      -0.022124238312244415 6.590969860553741e-05 -0.9997551441192627 -0.1648029237985611
+      -0.5643711686134338 -0.8254274725914001 0.012434922158718109 0.05916665121912956
+      -0.8252244591712952 0.5645080804824829 0.018299175426363945 -0.8986464142799377
+    </Item>
+    <Item>
+      -0.04834597557783127 -0.07039047032594681 0.996347188949585 -0.1691208779811859
+      -0.9988298416137695 0.004461047239601612 -0.048151299357414246 -0.05098073557019234
+      -0.0010553044266998768 -0.9975090026855469 -0.07052383571863174 -1.0597041845321655
+    </Item>
+    <Item>
+      -0.07522990554571152 -0.04534813016653061 -0.9961344599723816 -0.13438759744167328
+      0.0833686888217926 -0.9957539439201355 0.0390346497297287 0.14012886583805084
+      -0.9936749339103699 -0.0801098421216011 0.07869110256433487 -0.5538887977600098
+    </Item>
+    <Item>
+      -0.07705411314964294 -0.04215472936630249 -0.9961352944374084 -0.13413569331169128
+      0.04156271740794182 -0.9983731508255005 0.03903442621231079 0.025508524850010872
+      -0.996160089969635 -0.03839433193206787 0.07868082076311111 -0.4938637912273407
+    </Item>
+    <Item>
+      -0.07708647847175598 -0.04215496405959129 -0.9961327910423279 -0.19665561616420746
+      0.04156219959259033 -0.9983732104301453 0.039033450186252594 0.002948528388515115
+      -0.9961576461791992 -0.03839252144098282 0.07871313393115997 -0.07689390331506729
+    </Item>
+    <Item>
+      -0.07708082348108292 -0.04215463623404503 -0.9961332082748413 -0.12482120096683502
+      0.04156257212162018 -0.9983732104301453 0.03903331235051155 0.1324152797460556
+      -0.9961580634117126 -0.03839314356446266 0.0787074863910675 -0.42899128794670105
+    </Item>
+    <Item>
+      0.07708260416984558 0.04215475916862488 -0.9961330890655518 0.09999998658895493
+      0.04156084358692169 -0.9983732104301453 -0.03903350606560707 0.007100999820977449
+      -0.9961580634117126 -0.03839132562279701 -0.0787091925740242 -0.05267102271318436
+    </Item>
+    <Item>
+      -0.07707574963569641 -0.04215450584888458 -0.9961336255073547 -0.10000000149011612
+      0.041561778634786606 -0.9983731508255005 0.039033442735672 0.007100999820977449
+      -0.9961585402488708 -0.03839254751801491 0.07870237529277802 -0.052671004086732864
+    </Item>
+    <Item>
+      -5.399906513048336e-07 0.0 -0.9999999403953552 -1.432001006662631e-08
+      0.0 -1.0 0.0 0.11994582414627075
+      -0.9999999403953552 0.0 5.399906513048336e-07 -0.024648725986480713
+    </Item>
+    <Item>
+      0.07707709074020386 0.04215460270643234 -0.99613356590271 0.09999997913837433
+      0.04156181961297989 -0.9983730316162109 -0.03903349116444588 0.11994582414627075
+      -0.9961584210395813 -0.038392528891563416 -0.07870371639728546 -0.024648796766996384
+    </Item>
+    <Item>
+      -0.07707220315933228 -0.04215569421648979 -0.9961338639259338 -0.10000000894069672
+      0.04156170412898064 -0.9983731508255005 0.03903477266430855 0.11994582414627075
+      -0.99615877866745 -0.03839252516627312 0.07869887351989746 -0.024648655205965042
+    </Item>
+    <Item>
+      -5.399906513048336e-07 0.0 -0.9999999403953552 -7.698588433413533e-09
+      0.0 -1.0 0.0 -0.12415821850299835
+      -0.9999999403953552 0.0 5.399906513048336e-07 -0.014604092575609684
+    </Item>
+    <Item>
+      0.07707709074020386 0.04215460270643234 -0.99613356590271 0.09999998658895493
+      0.04156181961297989 -0.9983730316162109 -0.03903349116444588 -0.12415821850299835
+      -0.9961584210395813 -0.038392528891563416 -0.07870371639728546 -0.01460416242480278
+    </Item>
+    <Item>
+      -0.07707218825817108 -0.04215569421648979 -0.9961338639259338 -0.10000000149011612
+      0.04156170412898064 -0.9983731508255005 0.03903477266430855 -0.12415821850299835
+      -0.99615877866745 -0.03839252516627312 0.07869885861873627 -0.014604022726416588
+    </Item>
+    <Item>
+      -5.399906513048336e-07 0.0 0.9999999403953552 -1.3016280497879507e-08
+      0.0 -1.0 0.0 0.007100999820977449
+      0.9999999403953552 0.0 5.399906513048336e-07 -0.022670984268188477
+    </Item>
+    <Item>
+      -7.759845175314695e-07 -6.269856811513819e-08 0.9999999403953552 -1.6174604766661105e-08
+      0.09511353075504303 -0.9954663515090942 1.1392319088088243e-08 0.01260330155491829
+      0.9954662919044495 0.09511352330446243 7.784301487845369e-07 -0.007531941868364811
+    </Item>
+    <Item>
+      -7.731924256404454e-07 -1.000407246465329e-05 0.9999999403953552 -6.038234801053477e-08
+      0.006451629102230072 -0.9999790787696838 -9.998877430916764e-06 0.01901078410446644
+      0.9999790787696838 0.006451629102230072 8.377190852115746e-07 0.059529658406972885
+    </Item>
+    <Item>
+      -1.607104138656723e-07 -2.54365062346551e-08 0.9999999403953552 -1.0714680342971405e-07
+      0.054121341556310654 -0.9985342025756836 -1.6703253891137138e-08 0.0194558072835207
+      0.9985342025756836 0.05412134528160095 1.6185163076443132e-07 0.12850283086299896
+    </Item>
+    <Item>
+      4.906311232844018e-07 -4.013651960121933e-06 0.9999999403953552 -1.2165108387307555e-07
+      -0.012435775250196457 -0.999922513961792 -4.007242296211189e-06 0.024331701919436455
+      0.999922513961792 -0.012435771524906158 -5.40505880053388e-07 0.21846340596675873
+    </Item>
+    <Item>
+      0.9218939542770386 0.302295446395874 -0.24234099686145782 0.11999987810850143
+      0.3115832507610321 -0.9502190947532654 3.424743226787541e-07 0.01735668070614338
+      -0.23027685284614563 -0.0755097046494484 -0.9701911211013794 0.45919427275657654
+    </Item>
+    <Item>
+      0.5441051721572876 0.013060304336249828 -0.8389154672622681 0.20499372482299805
+      0.023995021358132362 -0.9997122883796692 -5.690981765837932e-07 0.0460832342505455
+      -0.8386738300323486 -0.02012951858341694 -0.5442618131637573 0.437961608171463
+    </Item>
+    <Item>
+      0.5434482097625732 -0.029911736026406288 -0.8389096856117249 0.38020914793014526
+      -0.054958779364824295 -0.9984887838363647 -5.573887165155611e-07 0.05381038784980774
+      -0.8376415967941284 0.046105705201625824 -0.5442707538604736 0.1678878366947174
+    </Item>
+    <Item>
+      0.543427050113678 -0.029911085963249207 -0.8389233946800232 0.5552160143852234
+      -0.05495758727192879 -0.9984887838363647 8.298839588860574e-07 0.03611265867948532
+      -0.8376553654670715 0.04610470309853554 -0.5442495942115784 -0.10185163468122482
+    </Item>
+    <Item>
+      0.20617756247520447 -0.13039003312587738 -0.9697882533073425 0.5706735849380493
+      -0.5344933867454529 -0.8451727032661438 1.8694174741540337e-06 0.03186393901705742
+      -0.8196386694908142 0.5183448791503906 -0.24394828081130981 -0.12989743053913116
+    </Item>
+    <Item>
+      0.2589896619319916 -0.07304077595472336 -0.9631144404411316 0.5851007103919983
+      -0.27142423391342163 -0.9624598622322083 3.11303188027523e-06 -0.005537168588489294
+      -0.9269589781761169 0.2614116668701172 -0.26909223198890686 -0.18725161254405975
+    </Item>
+    <Item>
+      0.2882798910140991 -0.012486062943935394 -0.9574647545814514 0.5966793298721313
+      -0.04326285794377327 -0.9990637302398682 2.9377697501331568e-06 -0.017671646550297737
+      -0.9565680623054504 0.041421759873628616 -0.2885502278804779 -0.2286929190158844
+    </Item>
+    <Item>
+      0.25899219512939453 -0.07303720712661743 -0.9631140232086182 0.5931816101074219
+      -0.27142098546028137 -0.9624606966972351 -2.1420447637865436e-07 -0.013442270457744598
+      -0.926959216594696 0.2614092528820038 -0.26909372210502625 -0.21618810296058655
+    </Item>
+    <Item>
+      0.20618055760860443 -0.13039128482341766 -0.9697874188423157 0.5660232901573181
+      -0.5344927310943604 -0.8451731204986572 1.4964637102821143e-06 0.005811944138258696
+      -0.8196383118629456 0.5183439254760742 -0.2439514845609665 -0.17868028581142426
+    </Item>
+    <Item>
+      0.4265263080596924 0.8841192126274109 -0.190810427069664 0.693710207939148
+      -0.08036089688539505 -0.17308534681797028 -0.9816231727600098 0.025646472349762917
+      -0.9008979201316833 0.43402180075645447 -0.0027768872678279877 -0.1695859581232071
+    </Item>
+    <Item>
+      -0.05382172018289566 0.9839046597480774 -0.170397087931633 0.7187694311141968
+      -0.05647163838148117 -0.17337071895599365 -0.9832364916801453 0.020925147458910942
+      -0.9969523549079895 -0.04329665005207062 0.06489372998476028 -0.22251583635807037
+    </Item>
+    <Item>
+      -0.3191281855106354 0.9348909854888916 -0.15535806119441986 0.7171573638916016
+      -0.0292650293558836 -0.17357297241687775 -0.9843863248825073 0.01923370733857155
+      -0.9472596049308777 -0.309598445892334 0.0827515572309494 -0.252376526594162
+    </Item>
+    <Item>
+      0.4265250563621521 0.8841198086738586 -0.19081051647663116 0.7095920443534851
+      -0.08035647124052048 -0.17308756709098816 -0.981623113155365 0.022661332041025162
+      -0.9008989334106445 0.43401971459388733 -0.0027814828790724277 -0.20564548671245575
+    </Item>
+    <Item>
+      0.25192537903785706 0.9677349328994751 -0.004795830696821213 0.6987075805664062
+      -0.01903102546930313 -8.471566843581968e-07 -0.9998190402984619 0.02829117700457573
+      -0.9675593972206116 0.25197112560272217 0.018416721373796463 -0.1659744828939438
+    </Item>
+    <Item>
+      -0.15656119585037231 0.9876370429992676 0.00785384513437748 0.7149195075035095
+      -0.05010584741830826 -9.159244314105308e-07 -0.998744010925293 0.027066456153988838
+      -0.9863964319229126 -0.15675786137580872 0.04948647320270538 -0.22823978960514069
+    </Item>
+    <Item>
+      -0.5352136492729187 0.8427020311355591 0.05830572172999382 0.7085319757461548
+      -0.10829924046993256 -8.153944577315997e-07 -0.9941183924674988 0.025022178888320923
+      -0.8377456068992615 -0.5383799076080322 0.09126436710357666 -0.2684842050075531
+    </Item>
+    <Item>
+      0.30394405126571655 0.9140290021896362 0.26864326000213623 0.6649236679077148
+      0.07520505785942078 0.25808414816856384 -0.9631910920143127 0.03118489496409893
+      -0.9497167468070984 0.3129594922065735 0.009703550487756729 -0.17888659238815308
+    </Item>
+    <Item>
+      -0.17593681812286377 0.9480307102203369 0.26511165499687195 0.6817615628242493
+      -0.06077044457197189 0.25833871960639954 -0.9641412496566772 0.03535108268260956
+      -0.9825236797332764 -0.1857386976480484 0.012160969898104668 -0.23149867355823517
+    </Item>
+    <Item>
+      -0.5682616829872131 0.7593575119972229 0.31694623827934265 0.675061047077179
+      -0.18939714133739471 0.25413352251052856 -0.9484434723854065 0.033036671578884125
+      -0.8007541298866272 -0.5989924073219299 -0.0005941661074757576 -0.26891785860061646
+    </Item>
+    <Item>
+      0.4340401291847229 0.7779150605201721 0.4543759524822235 0.6135513186454773
+      0.18792285025119781 0.4150863289833069 -0.8901622295379639 0.03341658040881157
+      -0.881075382232666 0.47175368666648865 0.03397608548402786 -0.20281153917312622
+    </Item>
+    <Item>
+      -0.162267804145813 0.8821173310279846 0.44219711422920227 0.634162187576294
+      -0.169862300157547 0.416474848985672 -0.8931381702423096 0.04234028235077858
+      -0.9720163345336914 -0.2200399488210678 0.08225797861814499 -0.24465033411979675
+    </Item>
+    <Item>
+      -0.3320479393005371 0.8112500309944153 0.4812665283679962 0.6295461058616638
+      -0.2705806493759155 0.40685269236564636 -0.8725005388259888 0.03750818595290184
+      -0.9036204814910889 -0.41993314027786255 0.08441393077373505 -0.27230170369148254
+    </Item>
+    <Item>
+      0.543427050113678 -0.02991093508899212 -0.8389233946800232 0.5919690728187561
+      -0.05495714023709297 -0.99848872423172 9.431116723135347e-07 0.03239594027400017
+      -0.8376554250717163 0.04610426351428032 -0.5442495942115784 -0.1585008054971695
+    </Item>
+    <Item>
+      0.543427050113678 -0.02991093508899212 -0.8389233946800232 0.5919690728187561
+      -0.05495714023709297 -0.99848872423172 9.431116723135347e-07 0.03239594027400017
+      -0.8376554250717163 0.04610426351428032 -0.5442495942115784 -0.1585008054971695
+    </Item>
+    <Item>
+      0.28991010785102844 0.3781891167163849 -0.8791615962982178 0.6381280422210693
+      -0.33747977018356323 -0.8192090392112732 -0.46368542313575745 0.026069745421409607
+      -0.8955777287483215 0.43112626671791077 -0.10986582189798355 -0.1658022552728653
+    </Item>
+    <Item>
+      0.43403980135917664 0.7779137492179871 0.4543783664703369 0.5522699952125549
+      0.18792535364627838 0.41508781909942627 -0.8901609182357788 0.03628836199641228
+      -0.881074845790863 0.4717544913291931 0.03397496044635773 -0.17949555814266205
+    </Item>
+    <Item>
+      0.5434356331825256 -0.029910624027252197 -0.8389178514480591 0.4677127003669739
+      -0.054957885295152664 -0.9984887838363647 -4.7583165496689617e-07 0.04496144503355026
+      -0.8376498222351074 0.04610535874962807 -0.5442581176757812 0.033016838133335114
+    </Item>
+    <Item>
+      0.5441303849220276 0.013059900142252445 -0.8388991355895996 0.20499376952648163
+      0.023994900286197662 -0.9997122883796692 5.550182322622277e-07 0.0460832342505455
+      -0.8386574983596802 -0.02012963593006134 -0.5442870259284973 0.4379615783691406
+    </Item>
+    <Item>
+      0.5440950989723206 0.013059554621577263 -0.8389220237731934 0.38073936104774475
+      0.023995021358132362 -0.9997122883796692 3.724156272255641e-08 0.05383370444178581
+      -0.8386803269386292 -0.020130004733800888 -0.5442517399787903 0.16707272827625275
+    </Item>
+    <Item>
+      -0.9218930006027222 -0.3022955358028412 -0.24234405159950256 -0.12000010162591934
+      0.3115840554237366 -0.9502186179161072 -1.6570588741160464e-06 0.01735762692987919
+      -0.23027929663658142 -0.07551206648349762 0.9701902866363525 0.45919424295425415
+    </Item>
+    <Item>
+      -0.5441139936447144 -0.013062093406915665 -0.8389096260070801 -0.20499412715435028
+      0.023998243734240532 -0.9997120499610901 5.613464963971637e-07 0.04608428105711937
+      -0.8386679291725159 -0.02013208530843258 0.5442707538604736 0.43796226382255554
+    </Item>
+    <Item>
+      -0.5434386134147644 0.02991013415157795 -0.8389158844947815 -0.3802085816860199
+      -0.054955530911684036 -0.9984887838363647 -7.248402766890649e-08 0.053812310099601746
+      -0.8376479744911194 0.04610298201441765 0.54426109790802 0.16788794100284576
+    </Item>
+    <Item>
+      -0.543442964553833 0.029909634962677956 -0.838913083076477 -0.5552119016647339
+      -0.054955530911684036 -0.9984887838363647 8.060022764766472e-07 0.03611528500914574
+      -0.8376451730728149 0.046103306114673615 0.5442653894424438 -0.1018538624048233
+    </Item>
+    <Item>
+      -0.20617853105068207 0.1303837150335312 -0.9697889089584351 -0.5706666707992554
+      -0.5344913005828857 -0.8451739549636841 3.7187699035712285e-06 0.03186666965484619
+      -0.8196396827697754 0.5183444023132324 0.24394571781158447 -0.12990285456180573
+    </Item>
+    <Item>
+      -0.258989542722702 0.07302991300821304 -0.9631153345108032 -0.5850940346717834
+      -0.2714189291000366 -0.9624612331390381 6.3261459217756055e-06 -0.005534276366233826
+      -0.9269604682922363 0.26140928268432617 0.2690891623497009 -0.18725712597370148
+    </Item>
+    <Item>
+      -0.28830790519714355 0.012475238181650639 -0.9574564695358276 -0.5966724753379822
+      -0.043257348239421844 -0.9990639090538025 8.108325346256606e-06 -0.01766853779554367
+      -0.9565597772598267 0.04141933470964432 0.28857776522636414 -0.22869855165481567
+    </Item>
+    <Item>
+      -0.2589859366416931 0.07303115725517273 -0.9631162285804749 -0.5931780338287354
+      -0.2714215815067291 -0.962460458278656 4.834705123357708e-06 -0.013438875786960125
+      -0.9269607067108154 0.2614116966724396 0.2690860331058502 -0.21619153022766113
+    </Item>
+    <Item>
+      -0.2061777561903 0.13038507103919983 -0.9697889089584351 -0.5660233497619629
+      -0.5344930291175842 -0.8451728820800781 2.6213958790322067e-06 0.005815301090478897
+      -0.8196387887001038 0.518345832824707 0.24394579231739044 -0.1786828637123108
+    </Item>
+    <Item>
+      -0.42652204632759094 0.8841210603713989 0.19081084430217743 -0.6937019228935242
+      -0.08036081492900848 0.17308567464351654 -0.9816226959228516 0.025649433955550194
+      -0.9009000658988953 -0.43401744961738586 -0.002776235342025757 -0.16958986222743988
+    </Item>
+    <Item>
+      0.05383024364709854 0.9839041233062744 0.17039620876312256 -0.7187614440917969
+      -0.05647222697734833 0.17337025701999664 -0.9832361936569214 0.020928002893924713
+      -0.9969518184661865 0.04330524429678917 0.06489576399326324 -0.22252097725868225
+    </Item>
+    <Item>
+      0.31913506984710693 0.9348887801170349 0.1553567498922348 -0.7171489596366882
+      -0.02926611341536045 0.17357245087623596 -0.9843860268592834 0.0192364901304245
+      -0.9472571611404419 0.3096054792404175 0.08275355398654938 -0.2523828148841858
+    </Item>
+    <Item>
+      -0.4265216588973999 0.884121298789978 0.1908106505870819 -0.709583580493927
+      -0.08036001771688461 0.17308583855628967 -0.9816227555274963 0.02266431227326393
+      -0.9009003043174744 -0.4340169131755829 -0.002776924055069685 -0.20564953982830048
+    </Item>
+    <Item>
+      -0.25192004442214966 0.9677361845970154 0.004793784115463495 -0.6987007260322571
+      -0.019031766802072525 -1.5341546486524749e-06 -0.9998188018798828 0.028294110670685768
+      -0.9675607681274414 -0.25196564197540283 0.01841808296740055 -0.16598044335842133
+    </Item>
+    <Item>
+      0.15656326711177826 0.9876366853713989 -0.007857056334614754 -0.7149125337600708
+      -0.05010722950100899 -2.177771875722101e-06 -0.9987436532974243 0.02706940285861492
+      -0.9863959550857544 0.15676026046276093 0.04948735609650612 -0.22824588418006897
+    </Item>
+    <Item>
+      0.5352160930633545 0.8427003026008606 -0.05830875039100647 -0.7085248231887817
+      -0.10830111056566238 -1.4151719369692728e-06 -0.9941178560256958 0.025025075301527977
+      -0.8377435803413391 0.538382887840271 0.09126458317041397 -0.2684902846813202
+    </Item>
+    <Item>
+      -0.3039399981498718 0.9140296578407288 -0.2686454653739929 -0.6649196147918701
+      0.07520586252212524 -0.25808635354042053 -0.9631903767585754 0.031187692657113075
+      -0.9497179985046387 -0.3129558265209198 0.009702339768409729 -0.17889045178890228
+    </Item>
+    <Item>
+      0.17594149708747864 0.9480290412902832 -0.2651142477989197 -0.6817572116851807
+      -0.060772527009248734 -0.25834110379219055 -0.9641404151916504 0.03535391390323639
+      -0.9825228452682495 0.1857437938451767 0.012161162681877613 -0.2315026968717575
+    </Item>
+    <Item>
+      0.5682649612426758 0.7593538761138916 -0.31694892048835754 -0.6750566363334656
+      -0.18940195441246033 -0.2541334927082062 -0.9484425187110901 0.0330394022166729
+      -0.8007508516311646 0.598997175693512 -0.0005920634139329195 -0.2689219117164612
+    </Item>
+    <Item>
+      -0.4340331554412842 0.7779160737991333 -0.45438072085380554 -0.6135433912277222
+      0.18792597949504852 -0.4150899350643158 -0.8901596665382385 0.0334194079041481
+      -0.8810781836509705 -0.4717487394809723 0.03397217392921448 -0.20281623303890228
+    </Item>
+    <Item>
+      0.16227290034294128 0.8821136951446533 -0.44220227003097534 -0.6341539621353149
+      -0.16986225545406342 -0.4164796471595764 -0.8931357860565186 0.042343348264694214
+      -0.9720155000686646 0.2200450450181961 0.08225446194410324 -0.24465510249137878
+    </Item>
+    <Item>
+      0.3320544958114624 0.8112444281578064 -0.4812711775302887 -0.6295374035835266
+      -0.27058151364326477 -0.40685656666755676 -0.8724983334541321 0.03751106187701225
+      -0.9036179184913635 0.4199398458003998 0.08440922945737839 -0.2723076045513153
+    </Item>
+    <Item>
+      -0.5434353947639465 0.02990959770977497 -0.8389180302619934 -0.5919653177261353
+      -0.05495523288846016 -0.9984887838363647 1.5932580765820603e-07 0.032398611307144165
+      -0.8376501202583313 0.04610297456383705 0.5442578196525574 -0.15850423276424408
+    </Item>
+    <Item>
+      -0.5434353947639465 0.02990959770977497 -0.8389180302619934 -0.5919653177261353
+      -0.05495523288846016 -0.9984887838363647 1.5932580765820603e-07 0.032398611307144165
+      -0.8376501202583313 0.04610297456383705 0.5442578196525574 -0.15850423276424408
+    </Item>
+    <Item>
+      -0.28990864753723145 -0.37819117307662964 -0.8791610598564148 -0.6381217837333679
+      -0.337478369474411 -0.8192086219787598 0.46368667483329773 0.026072420179843903
+      -0.8955785632133484 0.43112462759017944 0.10986437648534775 -0.16580894589424133
+    </Item>
+    <Item>
+      -0.4340316951274872 0.7779163122177124 -0.4543817341327667 -0.5522652864456177
+      0.1879260092973709 -0.41509103775024414 -0.8901590704917908 0.03629119694232941
+      -0.8810788989067078 -0.47174742817878723 0.03397196903824806 -0.1794978678226471
+    </Item>
+    <Item>
+      -0.5434387922286987 0.02990959770977497 -0.8389158248901367 -0.46771037578582764
+      -0.05495523288846016 -0.9984887838363647 3.837022575226001e-07 0.04496369883418083
+      -0.8376479148864746 0.04610297456383705 0.5442612171173096 0.033015742897987366
+    </Item>
+    <Item>
+      -0.5441139936447144 -0.013062064535915852 -0.8389096260070801 -0.20499412715435028
+      0.023998217657208443 -0.9997120499610901 5.43889314030821e-07 0.04608428478240967
+      -0.8386679291725159 -0.020132074132561684 0.5442707538604736 0.43796223402023315
+    </Item>
+    <Item>
+      -0.5441202521324158 -0.013061517849564552 -0.8389055728912354 -0.380739688873291
+      0.023997647687792778 -0.9997119903564453 8.53278265822155e-08 0.05383561551570892
+      -0.8386638760566711 -0.02013174630701542 0.5442769527435303 0.167073592543602
+    </Item>
+    <Item>
+      2.0850637838520925e-07 2.058925474557327e-06 0.9999999403953552 -1.0113927118027277e-07
+      -0.22905127704143524 -0.9734142422676086 2.0519437384791672e-06 0.021831994876265526
+      0.9734142422676086 -0.22905127704143524 2.686365974113869e-07 0.4194452166557312
+    </Item>
+    <Item>
+      -2.15204750020348e-06 2.6055582566186786e-05 0.9999999403953552 -6.816900821604577e-08
+      0.008807659149169922 -0.9999611377716064 2.607352325867396e-05 -0.014886329881846905
+      0.9999611377716064 0.008807659149169922 1.922475121318712e-06 0.5754958987236023
+    </Item>
+    <Item>
+      -7.34443744931923e-07 1.5055601579661015e-05 0.9999999403953552 -6.816926401143064e-08
+      0.00880484189838171 -0.9999611377716064 1.5061480553413276e-05 -0.014886349439620972
+      0.9999611377716064 0.00880484189838171 6.018529461471189e-07 0.5754958987236023
+    </Item>
+    <Item>
+      -1.1727389619409223e-06 1.405560124112526e-05 0.9999999403953552 -2.4626368144708977e-07
+      0.008807361125946045 -0.9999611377716064 1.4065381037653424e-05 -0.013724490068852901
+      0.9999611377716064 0.008807361125946045 1.0489004580449546e-06 0.707429826259613
+    </Item>
+    <Item>
+      -1.1727389619409223e-06 1.405560124112526e-05 0.9999999403953552 -2.4626368144708977e-07
+      0.008807361125946045 -0.9999611377716064 1.4065381037653424e-05 -0.013724490068852901
+      0.9999611377716064 0.008807361125946045 1.0489004580449546e-06 0.707429826259613
+    </Item>
+    <Item>
+      -4.2784157017194957e-07 1.405560124112526e-05 0.9999999403953552 -6.816926401143064e-08
+      0.00880484189838171 -0.9999611377716064 1.4058820852369536e-05 -0.014886349439620972
+      0.9999611377716064 0.00880484189838171 3.04067327761004e-07 0.5754958987236023
+    </Item>
+    <Item>
+      0.5967351794242859 0.7796971797943115 0.18968264758586884 -0.038749512284994125
+      -0.7987927794456482 0.5546830296516418 0.23293109238147736 -0.01399250328540802
+      0.07640200853347778 -0.2905152440071106 0.9538154602050781 0.6730265021324158
+    </Item>
+    <Item>
+      0.08882015198469162 0.9960240721702576 0.00684181647375226 0.12443241477012634
+      -0.9960476160049438 0.08881805092096329 0.0006315226783044636 -0.02318718284368515
+      2.1181063857511617e-05 -0.006871010642498732 0.9999762177467346 0.6582477688789368
+    </Item>
+    <Item>
+      0.08882374316453934 0.9960238933563232 0.0068441894836723804 0.12386096268892288
+      -0.9960473775863647 0.0888216495513916 0.0006325061549432576 -0.022973941639065742
+      2.190842860727571e-05 -0.006873477250337601 0.9999763369560242 0.6601571440696716
+    </Item>
+    <Item>
+      0.9142842888832092 -0.2571946680545807 0.312945693731308 0.03382061421871185
+      0.3295169770717621 0.9215548634529114 -0.20531733334064484 -0.025579435750842094
+      -0.23559023439884186 0.2908393442630768 0.9273132085800171 0.6465365290641785
+    </Item>
+    <Item>
+      0.4861617982387543 0.8735517263412476 -0.02353554405272007 -0.053629521280527115
+      -0.8601342439651489 0.47359102964401245 -0.1894218921661377 -0.018185976892709732
+      -0.1543237566947937 0.11233332008123398 0.9816136956214905 0.5752541422843933
+    </Item>
+    <Item>
+      -0.08880269527435303 0.9960227608680725 -0.007257161196321249 -0.1244400143623352
+      -0.9960378408432007 -0.08883403241634369 -0.004100964870303869 -0.023190556094050407
+      -0.004729259759187698 0.006864318158477545 0.9999650716781616 0.6582490801811218
+    </Item>
+    <Item>
+      -0.0888017863035202 0.9960228800773621 -0.0072570061311125755 -0.12386481463909149
+      -0.9960380792617798 -0.08883294463157654 -0.004100056830793619 -0.022977326065301895
+      -0.00472848117351532 0.0068640876561403275 0.9999651312828064 0.6601570248603821
+    </Item>
+    <Item>
+      -0.9136078953742981 -0.25720468163490295 -0.3149067759513855 -0.03382435068488121
+      0.3299662172794342 -0.9215517044067383 -0.20460733771324158 -0.0255802683532238
+      -0.23757697641849518 -0.29083940386772156 0.9268060922622681 0.6465365290641785
+    </Item>
+    <Item>
+      -0.5958879590034485 0.7796830534934998 -0.19238461554050446 0.038756661117076874
+      -0.7998273968696594 -0.5547035336494446 0.22930298745632172 -0.01399141363799572
+      0.07206714898347855 0.29051321744918823 0.954153299331665 0.6730266213417053
+    </Item>
+    <Item>
+      -0.48624205589294434 0.873543918132782 0.022119013592600822 0.05362946540117264
+      -0.8595688939094543 -0.4736027121543884 -0.19194146990776062 -0.01818445697426796
+      -0.15719373524188995 -0.11234281957149506 0.9811568856239319 0.5752541422843933
+    </Item>
+    <Item>
+      -8.282922863145359e-06 1.0 4.405379741001525e-07 7.323350473598111e-06
+      -0.9948555827140808 -8.152999726007693e-06 0.10130326449871063 -0.012310739606618881
+      0.10130312293767929 2.534562781875138e-07 0.9948555827140808 0.6690589785575867
+    </Item>
+    <Item>
+      -4.95780841447413e-06 0.9999998807907104 -2.4212208700191695e-06 9.2060821188511e-09
+      -0.9999640583992004 -4.909414656140143e-06 0.008471068926155567 -0.020843638107180595
+      0.008471040986478329 2.4349417344637914e-06 0.9999640583992004 0.5822502970695496
+    </Item>
+    <Item>
+      -5.701292593585094e-07 0.9999998807907104 7.52504229240003e-06 -3.744651735360094e-07
+      0.39689213037490845 7.160959739849204e-06 -0.9178652167320251 -0.09577510505914688
+      -0.9178652167320251 2.435138640066725e-06 -0.39689216017723083 0.5802607536315918
+    </Item>
+    <Item>
+      0.840219259262085 -0.36578643321990967 0.4002894461154938 0.0004255951789673418
+      0.4432968199253082 0.8884966969490051 -0.11858031898736954 -0.1098565086722374
+      -0.31228089332580566 0.27708059549331665 0.9086840748786926 0.5630106329917908
+    </Item>
+    <Item>
+      -0.8400374054908752 -0.36576464772224426 -0.4006907343864441 -0.0004260620044078678
+      0.44333913922309875 -0.8885003924369812 -0.11839405447244644 -0.10985653102397919
+      -0.3127095699310303 -0.2770974338054657 0.9085314869880676 0.5630106329917908
+    </Item>
+    <Item>
+      -6.287001269811299e-06 0.9999997019767761 -4.975235242454801e-06 3.714614877026179e-06
+      -0.7934398651123047 -7.807025212969165e-06 -0.6086485981941223 -0.017534011974930763
+      -0.6086487770080566 1.649067371545243e-08 0.7934398055076599 0.5899041295051575
+    </Item>
+    <Item>
+      -4.663966137741227e-06 0.9999997019767761 -1.573680208366568e-07 3.4324409625696717e-06
+      -1.0 -4.454463123693131e-06 2.682211857063521e-07 -0.0491989366710186
+      8.94070240065048e-08 5.288535476211109e-08 1.0 0.5161562561988831
+    </Item>
+    <Item>
+      -1.728260059508102e-07 0.9999997019767761 5.974015948595479e-08 3.1412323551194277e-06
+      -0.3677813708782196 9.038921433557334e-08 0.9299123287200928 -0.10843349248170853
+      0.929912269115448 3.425859063099779e-08 0.36778151988983154 0.5164080262184143
+    </Item>
+    <Item>
+      0.8521972894668579 -0.4913809299468994 -0.1797328144311905 0.00041933433385565877
+      0.4527853727340698 0.8647381663322449 -0.21728630363941193 -0.1243467852473259
+      0.26219213008880615 0.10379059612751007 0.959417998790741 0.5292586088180542
+    </Item>
+    <Item>
+      -0.8526129126548767 -0.49137377738952637 0.17776881158351898 -0.0004132044850848615
+      0.4532780647277832 -0.8647419810295105 -0.21623972058296204 -0.1243467852473259
+      0.25997933745384216 -0.10379037261009216 0.9600195288658142 0.5292584896087646
+    </Item>
+    <Item>
+      -1.7882293832371943e-06 0.9999997019767761 -2.903983045143832e-07 3.405840516279568e-06
+      -0.9972621202468872 -1.595303956491989e-06 -0.07394731044769287 -0.05341669172048569
+      -0.0739474892616272 5.2885106072153576e-08 0.9972621202468872 0.5601877570152283
+    </Item>
+    <Item>
+      2.1071232936265005e-07 1.1065918442909606e-05 0.9999999403953552 -8.502686910105695e-08
+      -0.22904881834983826 -0.9734148383140564 1.0819991075550206e-05 0.003472458804026246
+      0.9734148383140564 -0.22904881834983826 2.3295253868127475e-06 0.497469037771225
+    </Item>
+    <Item>
+      0.9999999403953552 3.992170150013408e-06 6.894298962834e-07 0.3552890717983246
+      -4.003440608357778e-06 0.999852180480957 0.017168566584587097 0.003940763417631388
+      -6.288294116529869e-07 -0.017168564721941948 0.9998524188995361 0.21797242760658264
+    </Item>
+    <Item>
+      0.9999999403953552 3.9908532016852405e-06 6.895858177813352e-07 -0.35527825355529785
+      -4.002125479019014e-06 0.999852180480957 0.017168555408716202 0.003943505696952343
+      -6.286570624070009e-07 -0.017168553546071053 0.9998524188995361 0.21797257661819458
+    </Item>
+    <Item>
+      -1.0 0.0 0.0 -1.3016280497879507e-08
+      0.0 -1.0 0.0 0.007100999820977449
+      0.0 0.0 1.0 -0.018706023693084717
+    </Item>
+  </BoneTransforms>
+</Fragment>
