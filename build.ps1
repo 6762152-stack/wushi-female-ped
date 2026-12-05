@@ -18,6 +18,7 @@
 
 $ErrorActionPreference = "Stop"
 Set-StrictMode -Version Latest
+$LASTEXITCODE = 0  # StrictMode errors on first read of $LASTEXITCODE; pre-define it.
 
 $RepoRoot = (Get-Location).Path
 $WorkDir  = Join-Path $RepoRoot "work"
@@ -36,12 +37,18 @@ function Get-Extractor {
 
 function Invoke-Extractor($Target, $Extractor) {
     Write-Host "GTAExtractor <- $Target"
+    # NOTE: do NOT use `& exe` + $LASTEXITCODE here. On the runner the exe can
+    # be a GUI-subsystem binary, in which case `&` returns immediately and
+    # $LASTEXITCODE is never set (StrictMode then aborts). Start-Process
+    # -Wait -PassThru always yields a real exit code.
     if ($Extractor.Kind -eq "exe") {
-        & $Extractor.Path $Target
+        $proc = Start-Process -FilePath $Extractor.Path -ArgumentList "`"$Target`"" -Wait -PassThru -NoNewWindow
+        $code = $proc.ExitCode
     } else {
-        & dotnet $Extractor.Path $Target
+        $proc = Start-Process -FilePath "dotnet" -ArgumentList "`"$($Extractor.Path)`" `"$Target`"" -Wait -PassThru -NoNewWindow
+        $code = $proc.ExitCode
     }
-    if ($LASTEXITCODE -ne 0) { throw "GTAExtractor failed (exit $LASTEXITCODE) on: $Target" }
+    if ($code -ne 0) { throw "GTAExtractor failed (exit $code) on: $Target" }
 }
 
 function Test-Magic($Path, [byte[]]$Expected, $Label) {
